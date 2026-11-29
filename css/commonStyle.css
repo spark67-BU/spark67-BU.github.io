@@ -87,6 +87,7 @@ h1 {
 	color:azure;
 	margin: 0.5rem 10%;
 	border-radius: 6px;
+	justify-self: center;
 }
 
 footer {
