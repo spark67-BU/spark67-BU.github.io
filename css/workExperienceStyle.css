@@ -54,7 +54,7 @@ article {
     padding: 1rem;
 }
 
-#inprogress {
+.inprogress {
     color:rgb(197, 168, 1);
     
 }
@@ -148,4 +148,12 @@ h1{
 
 #unknown{
     max-width: 64px;
+}
+
+.complete, .current {
+    color:green;
+}
+
+.planned {
+    color: gray;
 }
