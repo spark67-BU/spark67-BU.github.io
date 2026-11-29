@@ -6,6 +6,8 @@
   <title>Sean Park's Professional Experience</title>
     <link rel="stylesheet" href="../css/commonStyle.css">
   <link rel="stylesheet" href="../css/workExperienceStyle.css">
+            <script src="../script/myExperience.js" defer></script>  
+
 </head>
 <body>
     <main>
@@ -24,6 +26,7 @@
     <h1>Professional Qualifications</h1>
     <h2> Education</h2>
 
+    <div>
     <div id="education">
         <article class="educationArticle" id="GraduateEducation">
             <h3>Graduate</h3>
@@ -31,7 +34,7 @@
             <h4>Boston University</h4>
             <h5>Masters  in Software Development</h5>
             <h5 id="inprogress">In Progress</h5>
-            <a>Planned Courses</a>
+            <a id="plannedCourses">Planned Courses</a>
         </article>
         <article class="educationArticle" id="UndergraduateEducation">
             <h3>Undergraduate</h3>
@@ -39,7 +42,31 @@
             <h4>North Carolina State University</h4>
             <h5>Bachelors in Computer Science (2021)</h5>
             <h5>Bachelors in Philosophy (2023)</h5>
-            <a>Relevant Courses</a>
+            <a id="relevantCoures">Relevant Courses</a>
+        </article>
+    </div>
+        <article id="educationDetailsNCSU" hidden>
+            <ul>
+                <li>Data Structures and Algorithms</li>
+                <li>Ethics in Computing</li>
+                <li>Discrete Mathematics</li>
+                <li>Computer Security</li>
+                <li>Artificial Intelligence</li>
+                <li>Software Engineering</li>
+                <li>Software Security</li>
+                <li>Computer Networks</li>
+                <li>Symbolic Logic</li>
+            </ul>
+        </article>
+
+        <article id="educationDetailsBU" hidden>
+            <ul>
+                <li>Frontend Web Development</li>
+                <li>Advanced Programming Techniques</li>
+                <li>Software Design and Patterns</li>
+                <li>Software Engineering</li>
+
+            </ul>
         </article>
     </div>
         <h2>Employment</h2>
@@ -108,6 +135,7 @@
         </article>
         <article class="educationArticle" id="GraduateEducation">
             <h3>Career Goal</h3>
+            <img id="unknown" alt="question mark" src="../img/questionmark.png">
             <h4>College or University</h4>
             <h5>Lecturer/Professor</h5>
         </article>
