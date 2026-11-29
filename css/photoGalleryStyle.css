@@ -44,7 +44,7 @@ h1 {
 }
 
 #imageFocus {
-    max-width: 90%;
+    max-width: 80%;
     max-height: 75vh;
     align-self: center;
 }
@@ -53,4 +53,8 @@ h1 {
     min-height: 50vh;
         text-align: center;
 
+}
+
+main {
+    min-height: 100vh;
 }
