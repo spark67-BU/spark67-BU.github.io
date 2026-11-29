@@ -1,6 +1,6 @@
 
 
-.Form {
+form {
     display: flex;
     font-size: 28px;
     background-color: bisque;
@@ -9,6 +9,7 @@
     justify-content: center;
     padding: 1rem;
     justify-self: center;
+    flex-direction: column;
 }
 
 main {
@@ -38,4 +39,9 @@ h1 {
 
 div {
     padding: 0 0 1rem;
+}
+
+#submitMessage {
+    font-size: 30px;
+    text-align: center;
 }

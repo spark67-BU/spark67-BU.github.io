@@ -24,24 +24,24 @@
         </nav>
     </header>
     <h1>Get In Touch With Me!</h1>
-<div class="Form">
+<div id="formDiv" class="Form">
     <form id="ContactMeForm">
         <div>
-        <label for="FirstName">First Name</label><br>
+        <label for="FirstName">First Name</label>
         <input id="FirstName" type="text" placeholder="First Name" class="textInput" required>
         <p id="erorMessageFirstName" class="errorMessage"></p>
         </div>
 
 
         <div>
-        <label for="LastName">Last Name</label><br>
+        <label for="LastName">Last Name</label>
         <input id="LastName" type="text" placeholder="Last Name" class="textInput" required>
         <p id="erorMessageLastName" class="errorMessage"></p>
         </div>
 
 
         <div>
-        <label for="EmailInput">Email</label><br>
+        <label for="EmailInput">Email</label>
         <input id="EmailInput" type="text" placeholder="example@example.com" class="textInput" required>
         <p id="erorMessageEmailInput" class="errorMessage"></p>
         </div>
@@ -53,10 +53,11 @@
 
          <div>
         <button type="button" id="submitForm" disabled class="submitButton">Submit</button>
-        <p id="erorMessageSubmitForm" class="errorMessage"></p>
+        <p id="erorMessageSubmitForm" ></p>
         </div>
     </form>
     </div>
+           <div id="submitMessage" class="finalMessage" hidden></div>
     </main>
     <footer>
 

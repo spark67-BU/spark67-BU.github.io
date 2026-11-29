@@ -1,12 +1,11 @@
 //I am pulling all of the relevant html items that  we plan  to take data from or modify
-
-const form =  document.getElementById('TTInsuranceSignUpForm');
+const form = document.getElementById('formDiv');
 
 const firstName = document.getElementById('FirstName');
 const lastName = document.getElementById('LastName');
 const emailInput = document.getElementById('EmailInput');
 const submitButton = document.getElementById('submitForm');
-const submissionMessage = document.getElementById('message');
+const submissionMessage = document.getElementById('submitMessage');
 
 const erorMessageFirstName = document.getElementById('erorMessageFirstName');
 const erorMessageLastName = document.getElementById('erorMessageLastName');
@@ -47,8 +46,7 @@ emailInput.addEventListener("input",enableSubmitButton);
 
 //Summary of user input.
 submitButton.addEventListener("click",() =>{
-    submissionMessage.innerHTML = "Thank you, " + firstName.value.trim() + " " + lastName.value.trim() + " for registering for a Trauma Team Health Package " + packageSelection.value.trim() + ". " 
-    + "Your email " + emailInput.value.trim() + " is registered and will be used as a sign in id on our subscriber portal.";
+    submissionMessage.innerHTML = "Thank you, " + firstName.value.trim() + " " + lastName.value.trim() + " for sending your message. I will try to get back to you as soon as possible. Look out for a email from SeanPark.Contact@pm.me" ;
     form.hidden = true;
     submissionMessage.hidden = false;
 }); 
