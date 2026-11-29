@@ -107,8 +107,8 @@ article > p {
 }
 
 h1 {
-    margin: 0.5rem;
-
+  justify-self: center;
+  max-width: 800px;
 }
 
 h1::before {
