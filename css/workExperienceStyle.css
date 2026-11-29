@@ -1,6 +1,6 @@
 
 
-#BUSEAL, #NCSUSEAL , #FIDELITYSEAL{
+#BUSEAL, #NCSUSEAL , #FIDELITYSEAL, #JHUSeal {
     margin: 1rem;
     width: 64px;
     height: 64px;
@@ -86,4 +86,21 @@ main {
     display: grid;
     justify-content: center;
 
+}
+
+#futureGoals{
+        display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 400px)) ;
+  justify-content: center;
+}
+
+#Tufts {
+        margin: 1rem;
+
+    height: 64px;
+
+}
+
+article > a {
+    color: black;
 }
