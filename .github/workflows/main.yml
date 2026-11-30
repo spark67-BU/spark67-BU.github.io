@@ -19,7 +19,7 @@ jobs:
         with:
           node-version: 22
           cache: npm
-          cache-dependency-path: spark67-BU.github.io/package-lock.json
+          cache-dependency-path: package-lock.json
       - run: npm ci
         working-directory: spark67-BU.github.io
       - run: npm run build
@@ -27,7 +27,7 @@ jobs:
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: spark67-BU.github.io/dist
+          path: dist
 
   deploy:
     needs: build
