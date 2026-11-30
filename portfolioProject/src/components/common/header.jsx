@@ -10,16 +10,16 @@ return (
         <a href="../index.html">Welcome</a>
       </li>
       <li>
-        <a href="../otherPages/photoGallery.html">Photo Gallery</a>
+        <a href="../photoGallery.html">Photo Gallery</a>
       </li>
       <li>
-        <a href="../otherPages/myHobbies.html">My Hobbies</a>
+        <a href="../myHobbies.html">My Hobbies</a>
       </li>
       <li>
-        <a href="../otherPages/myExperience.html">Work Experience</a>
+        <a href="../myExperience.html">Work Experience</a>
       </li>
       <li>
-        <a href="../otherPages/contactForm.html">Contact Me!</a>
+        <a href="../contactForm.html">Contact Me!</a>
       </li>
     </ul>
   </nav>
