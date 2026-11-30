@@ -106,14 +106,9 @@ article > p {
   cursor: url('../assets/Regen_Injection.webp') 16 16, auto;
 }
 
-h1 {
-  justify-self: center;
-  max-width: 800px;
-}
 
-h1::before {
-  content: "";
-}
+
+
 
 #hobbyNav > a {
   color: black;
