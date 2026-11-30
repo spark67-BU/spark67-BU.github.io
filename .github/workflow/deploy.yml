@@ -19,15 +19,15 @@ jobs:
         with:
           node-version: 22
           cache: npm
-          cache-dependency-path: portfolioProject/package-lock.json
+          cache-dependency-path: spark67-BU.github.io/package-lock.json
       - run: npm ci
-        working-directory: portfolioProject
+        working-directory: spark67-BU.github.io
       - run: npm run build
-        working-directory: portfolioProject
+        working-directory: spark67-BU.github.io
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: portfolioProject/dist
+          path: spark67-BU.github.io/dist
 
   deploy:
     needs: build
