@@ -33,7 +33,7 @@ return (
     Take a look below:
   </h2>
   <div id="photoCarouselContainer">
-    {/* based on https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Overflow/Carousels and https://www.w3schools.com/howto/howto_js_tab_img_gallery.asp*/}
+
     <ul id="photoCarouselPreview">
       <li className="imageslide">
         <img
