@@ -3,9 +3,7 @@
 }
 
 section {
-  background: white;
-
-
+  background: oldlace;
 }
 
 /* article {
@@ -130,6 +128,7 @@ article > p {
   margin: 0.25rem;
   text-align: center;
   padding: 0.5rem;
+  background-color: white;
 }
 
 .travelcard > img {
@@ -142,4 +141,25 @@ article > p {
 
 #travel {
   text-align: center;
+}
+
+section > h2 {
+    max-width: 15rem;
+    	margin: 0.5rem auto;
+    text-align: center;
+}
+
+section > p {
+    max-width: 20rem;
+    	margin: 0.5rem auto;
+    text-align: center;
+}
+
+#photography {
+      margin: 0.5rem auto;
+      text-align: center;
+}
+
+p {
+	font-size: 20px;
 }
