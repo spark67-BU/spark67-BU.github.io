@@ -1,3 +1,5 @@
+import ratSpin from '../../assets/rat-spinning.gif'
+
 export default function Footer() {
     return (
         <footer>
@@ -11,6 +13,8 @@ export default function Footer() {
       </a>
     </li>
   </ul>
+  <img id="ratspin" alt="rat spinning" src={ratSpin}/>
+
 </footer>
 
     )
