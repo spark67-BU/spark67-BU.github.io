@@ -43,3 +43,6 @@ div {
     font-size: 30px;
     text-align: center;
 }
+main {
+    min-height: 100vh;
+}
