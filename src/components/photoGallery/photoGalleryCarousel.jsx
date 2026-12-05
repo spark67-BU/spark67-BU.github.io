@@ -26,7 +26,7 @@ export default function PhotoGallery() {
     imageDescription.innerHTML = image.alt;
   }
 return (
-<>
+<main>
   <h1>Welcome to my Photo Gallery</h1>
   <h2>
     Occasionally, I take photos at places I visit! And rarely I will edit them.
@@ -146,7 +146,7 @@ return (
       <p id="imageDescription" />
     </div>
   </div>
-</>
+</main>
 
 
 )
