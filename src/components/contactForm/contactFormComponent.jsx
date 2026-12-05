@@ -2,7 +2,7 @@
 
 export default function ContactFormComponent() {
     return(
-        <>
+        <main>
   <h1>Get In Touch With Me!</h1>
   <div id="formDiv" className="Form">
     <form id="ContactMeForm">
@@ -62,7 +62,7 @@ export default function ContactFormComponent() {
     </form>
   </div>
   <div id="submitMessage" className="finalMessage" hidden="" />
-</>
+</main>
 
     )
 }
