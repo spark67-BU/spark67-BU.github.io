@@ -6,17 +6,8 @@
     height: 64px;
 }
 
-h2{
-    padding: 1rem
-}
 
-.icon {
 
-}
-
-p {
-    padding: 0.25rem
-}
 
 .pdf {
 
@@ -46,12 +37,22 @@ article {
     border: 1px solid ;
     border-radius: 5px;
     background-color: white;
+    display: inline-block;
 }
 
-#resumeButton {
-    background-color: crimson;
+.ending {
     border-radius: 5px;
     padding: 1rem;
+    align-self: center;
+    margin: 0.5rem auto;
+    text-align: center;
+}
+.ending > a {
+        background-color: crimson;
+        max-width: 200px;
+        max-height: 200px;
+        padding: 1rem;
+        border-radius: 5px;
 }
 
 .inprogress {
@@ -59,15 +60,6 @@ article {
     
 }
 
-#skills{
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)) ;
-
-}
-
-#skills > article {
-    text-align:  center;
-}
 
 
 .employmentSection {
@@ -85,6 +77,8 @@ main {
 
 #WorkExperience {
     display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 400px)) ;
+
     justify-content: center;
 
 }
@@ -103,7 +97,6 @@ main {
 }
 
 article > a {
-    display:inline-block;
     margin-top: 1rem;
     background-color: darkred;
     padding: 0.6rem 0.8rem;
@@ -113,35 +106,13 @@ article > a {
 
 
 
-
-
-
-#educationDetailsNCSU, #educationDetailsBU {
-    text-align: center;
-    margin: 0.5rem;
-    border: 1px solid ;
-    border-radius: 5px;
-    background-color: white;
-    justify-self: center;
-}
-
 .educationArticle:hover {
   border-color: red;
 
 }
 
-#educationDetailsNCSU[hidden] {
-    display:none;
-}
 
-#educationDetailsBU[hidden] {
-    display:none;
 
-}
-
-#educationDetailsNCSU, #educationDetailsBU {
-    transition: 1s ease-in-out
-}
 
 #unknown{
     max-width: 64px;
@@ -153,4 +124,11 @@ article > a {
 
 .planned {
     color: gray;
+}
+.symbol {
+    font-size: 64px;
+    margin: 1rem;
+}
+main {
+    min-height: 100vh;
 }
