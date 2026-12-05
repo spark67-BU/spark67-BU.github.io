@@ -16,8 +16,8 @@ export default function Hobbies() {
 
     <div className="Hobbies">
   <div id="hobbyNav">
-    <a href="#videogames">Video Games</a>
-    <a href="#travel">Travel</a>
+    <a href="#videogames">Video Games |</a>
+    <a href="#travel">Travel |</a>
     <a href="#photography">Photography</a>
   </div>
   <section className="videogames" id="videogames">
@@ -155,7 +155,7 @@ export default function Hobbies() {
   <section id="photography">
     <h2>Photography!</h2>
     <p>You can see more of my photography works here:</p>
-    <a href="../otherPages/photoGallery.html">Photo Gallery</a>
+    <a href="../photoGallery.html">Photo Gallery</a>
   </section>
 </div>
 </>
