@@ -19,9 +19,10 @@ export default function PhotoGallery() {
 
   function expandPhoto(image) {
         const expandedImage = document.getElementById("imageFocus");
+      let sourceString  = image.src;
+      let fullImageString = sourceString.replace("compressedImages", "fullImage");
+      expandedImage.src= fullImageString;
     
-    expandedImage.src=image.src;
-    expandedImage.src = image.src;
     expandedImage.alt = image.alt;
     const imageDescription = document.getElementById("imageDescription");
     imageDescription.innerHTML = image.alt;
