@@ -10,10 +10,10 @@
 	justify-content: center;
 	align-items: center;
 	padding: 2rem;
-	background-image: url("../img/photoGalleryFolder/DSC04745.jpg");
+	background-image: url("../assets/photoGalleryFolder/16.jpg");
 	background-repeat: no-repeat;
 	background-position:center;
-	background-size: auto 170vh  ;
+	background-size: auto 190vh  ;
 }
 
 h1 {
@@ -53,7 +53,9 @@ h2 {
 	border-radius: 6px;
 	padding: 1rem;
 } 
-
+p {
+	font-size: 20px;
+}
 
 /* 
 
