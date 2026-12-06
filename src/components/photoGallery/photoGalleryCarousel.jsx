@@ -33,7 +33,7 @@ import photo18Full from "../../assets/photoGalleryFolder/fullImage/18.jpg";
 
 export default function PhotoGallery() {
 
-  function expandPhoto(image) {
+  function expandPhoto(image, currentTarget) {
         const expandedImage = document.getElementById("imageFocus");
       // let sourceString  = image.src;
       expandedImage.src = image;
@@ -41,9 +41,9 @@ export default function PhotoGallery() {
     //   let imageTag = sourceString.substring(sourceString.lastIndexOf("/"));
     // console.log(imageTag);
     //   console.log(expandedImage.src);
-    expandedImage.alt = image.alt;
+    expandedImage.alt = currentTarget.alt;
     const imageDescription = document.getElementById("imageDescription");
-    imageDescription.innerHTML = image.alt;
+    imageDescription.innerHTML = currentTarget.alt;
 
   }
 return (
@@ -60,105 +60,105 @@ return (
         <img
           alt="landscape photo of three wolf statues at NC State"
           src={photo2} loading="lazy"
-          onClick={() => expandPhoto(photo2Full)}
+          onClick={(event) => expandPhoto(photo2Full, event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
           alt="photo of a wolf statue during the winter at NC State"
           src={photo3} loading="lazy"
-          onClick={() => expandPhoto(photo3Full)}
+          onClick={(event) => expandPhoto(photo3Full, event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
           alt="photo of a wolf statue during the winter at NC State"
           src={photo4} loading="lazy"
-          onClick={() => expandPhoto(photo4Full)}
+          onClick={(event) => expandPhoto(photo4Full, event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
           alt="photo of a wolf statue during the winter at NC State"
           src={photo5} loading="lazy"
-          onClick={() => expandPhoto(photo5Full)}
+          onClick={(event) => expandPhoto(photo5Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
           alt="photo of a wolf statue during the winter at NC State"
           src={photo6} loading="lazy"
-          onClick={() => expandPhoto(photo6Full)}
+          onClick={(event) => expandPhoto(photo6Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
           alt="landscape photo of three wolf statues during winter at NC State"
           src={photo7} loading="lazy"
-          onClick={() => expandPhoto(photo7Full)}
+          onClick={(event) => expandPhoto(photo7Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
           alt="landscape photo of three wolf statues during winter at NC State"
           src={photo8} loading="lazy"
-          onClick={() => expandPhoto(photo8Full)}
+          onClick={(event) => expandPhoto(photo8Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
           alt="image of a lime scooter on a bridge during the winter at NC State"
           src={photo10} loading="lazy"
-          onClick={() => expandPhoto(photo10Full)}
+          onClick={(event) => expandPhoto(photo10Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
           alt="squirrel on a branch eating an acorn"
           src={photo11} loading="lazy"
-          onClick={() => expandPhoto(photo11Full)}
+          onClick={(event) => expandPhoto(photo11Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
           alt="Pidgeon in the middle of eating a fry"
           src={photo12} loading="lazy"
-          onClick={() => expandPhoto(photo12Full)}
+          onClick={(event) => expandPhoto(photo12Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
           alt="Photo of the Talley Student Union during the afternoon"
           src={photo14} loading="lazy"
-          onClick={() => expandPhoto(photo14Full)}
+          onClick={(event) => expandPhoto(photo14Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
           alt="Photo of the Talley Student Union during the afternoon"
           src={photo15} loading="lazy"
-          onClick={() => expandPhoto(photo15Full)}
+          onClick={(event) => expandPhoto(photo15Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
           alt="Photo of the NC State Belltower"
           src={photo17} loading="lazy"
-          onClick={() => expandPhoto(photo17Full)}
+          onClick={(event) => expandPhoto(photo17Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
           alt="Photo of the NC State Belltower"
           src={photo18} loading="lazy"
-          onClick={() => expandPhoto(photo18Full)}
+          onClick={(event) => expandPhoto(photo18Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
           alt="squirrel in boston"
           src={photo1} loading="lazy"
-          onClick={() => expandPhoto(photo1Full)}
+          onClick={(event) => expandPhoto(photo1Full,  event.currentTarget)}
         />
       </li>
     </ul>
