@@ -1,0 +1,48 @@
+
+
+form {
+    display: flex;
+    font-size: 28px;
+    background-color: bisque;
+    border-radius: 5px;
+    border: 1px solid;
+    justify-content: center;
+    padding: 1rem;
+    flex-direction: column;
+    margin: 0.5rem auto;
+    max-width:800px;
+}
+
+main {
+    min-height: 100vh;
+}
+
+
+label {
+    text-align: center;
+}
+
+input {
+    font-size: 20px;
+    
+}
+
+textarea {
+    min-width: 20rem;
+    min-height: 10rem;
+    font-size: 20px;
+}
+
+
+
+div {
+    padding: 0 0 1rem;
+}
+
+#submitMessage {
+    font-size: 30px;
+    text-align: center;
+}
+main {
+    min-height: 100vh;
+}

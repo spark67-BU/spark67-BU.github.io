@@ -3,9 +3,7 @@
 }
 
 section {
-  background: white;
-
-
+  background: oldlace;
 }
 
 /* article {
@@ -37,7 +35,7 @@ img {
 
 /*This css trick came from https://css-tricks.com/fixed-background-effect/*/
 #worldofwarcraft {
-    background-image: url("../img/ascension.jpg");
+    background-image: url("../assets/ascension.jpg");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center; 
@@ -45,7 +43,7 @@ img {
 }
 
 #EVEOnline {
-    background-image: url("../img/titans.jpeg");
+    background-image: url("../assets/titans.jpeg");
       background-repeat: no-repeat;
   background-size: cover;
   background-position: center; 
@@ -53,7 +51,7 @@ img {
 }
 
 #minecraft {
-    background-image: url("../img/minecraftBackground.jpg");
+    background-image: url("../assets/minecraftBackground.jpg");
       background-repeat: no-repeat;
   background-size: cover;
   background-position: center; 
@@ -61,7 +59,7 @@ img {
 }
 
 #planetside2 {
-        background-image: url("../img/arenabreakoutinfinite.jpg");
+        background-image: url("../assets/arenabreakoutinfinite.jpg");
       background-repeat: no-repeat;
   background-size: cover;
   background-position: center; 
@@ -94,26 +92,21 @@ article > p {
 }
 
 #EVEOnline:hover {
-     cursor: url('../img/Combatlog.png') 32 32, auto;
+     cursor: url('../assets/Combatlog.png') 32 32, auto;
 
 }
 
 #minecraft{
-  cursor: url('../img/minecraftpickaxe.png') 32 32, auto;
+  cursor: url('../assets/minecraftpickaxe.png') 32 32, auto;
 }
 
 #planetside2:hover {
-  cursor: url('../img/Regen_Injection.webp') 16 16, auto;
+  cursor: url('../assets/Regen_Injection.webp') 16 16, auto;
 }
 
-h1 {
-    margin: 0.5rem;
 
-}
 
-h1::before {
-  content: "";
-}
+
 
 #hobbyNav > a {
   color: black;
@@ -125,8 +118,8 @@ h1::before {
 }
 .travel-grid-container {
   display: grid;
-  grid-template-columns: 1fr 1fr  ;
-
+  grid-template-columns: repeat(auto-fit, minmax(300px, 400px)) ;
+  justify-content: center;
 }
 .travelcard {
   border: 3px solid crimson;
@@ -135,12 +128,38 @@ h1::before {
   margin: 0.25rem;
   text-align: center;
   padding: 0.5rem;
+  background-color: white;
 }
 
 .travelcard > img {
-  max-width: 10rem;
+  max-height: 5rem;
 }
 
 #photography > a {
   color: crimson
+}
+
+#travel {
+  text-align: center;
+}
+
+section > h2 {
+    max-width: 15rem;
+    	margin: 0.5rem auto;
+    text-align: center;
+}
+
+section > p {
+    max-width: 20rem;
+    	margin: 0.5rem auto;
+    text-align: center;
+}
+
+#photography {
+      margin: 0.5rem auto;
+      text-align: center;
+}
+
+p {
+	font-size: 20px;
 }
