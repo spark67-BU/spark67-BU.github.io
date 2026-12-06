@@ -15,6 +15,22 @@ import photo15 from "../../assets/photoGalleryFolder/compressedImages/15.jpg";
 import photo17 from "../../assets/photoGalleryFolder/compressedImages/17.jpg";
 import photo18 from "../../assets/photoGalleryFolder/compressedImages/18.jpg";
 
+import photo1Full from "../../assets/photoGalleryFolder/fullImage/1.jpg";
+import photo2Full from "../../assets/photoGalleryFolder/fullImage/2.jpg";
+import photo3Full from "../../assets/photoGalleryFolder/fullImage/3.jpg";
+import photo4Full from "../../assets/photoGalleryFolder/fullImage/4.jpg";
+import photo5Full from "../../assets/photoGalleryFolder/fullImage/5.jpg";
+import photo6Full from "../../assets/photoGalleryFolder/fullImage/6.jpg";
+import photo7Full from "../../assets/photoGalleryFolder/fullImage/7.jpg";
+import photo8Full from "../../assets/photoGalleryFolder/fullImage/8.jpg";
+import photo10Full from "../../assets/photoGalleryFolder/fullImage/10.jpg";
+import photo11Full from "../../assets/photoGalleryFolder/fullImage/11.jpg";
+import photo12Full from "../../assets/photoGalleryFolder/fullImage/12.jpg";
+import photo14Full from "../../assets/photoGalleryFolder/fullImage/14.jpg";
+import photo15Full from "../../assets/photoGalleryFolder/fullImage/15.jpg";
+import photo17Full from "../../assets/photoGalleryFolder/fullImage/17.jpg";
+import photo18Full from "../../assets/photoGalleryFolder/fullImage/18.jpg";
+
 export default function PhotoGallery() {
 
   function expandPhoto(image) {
