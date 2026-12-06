@@ -109,7 +109,7 @@ return (
         <img
           alt="image of a lime scooter on a bridge during the winter at NC State"
           src={photo10} loading="lazy"
-          onClick={() => expandPhoto(photo9Full)}
+          onClick={() => expandPhoto(photo10Full)}
         />
       </li>
       <li className="imageslide">
