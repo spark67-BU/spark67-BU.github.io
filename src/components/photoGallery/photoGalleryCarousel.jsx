@@ -21,9 +21,11 @@ export default function PhotoGallery() {
         const expandedImage = document.getElementById("imageFocus");
     
     expandedImage.src=image.src;
-
+    expandedImage.src = image.src;
+    expandedImage.alt = image.alt;
     const imageDescription = document.getElementById("imageDescription");
     imageDescription.innerHTML = image.alt;
+
   }
 return (
 <main>

@@ -1,9 +1,9 @@
 
 
-#BUSEAL, #NCSUSEAL , #FIDELITYSEAL, #JHUSeal {
+.seal , #FIDELITYSEAL, #JHUSeal {
     margin: 1rem;
-    width: 64px;
-    height: 64px;
+    width: 100px;
+    height: 100px;
 }
 
 
@@ -92,7 +92,7 @@ main {
 #Tufts {
     margin: 1rem;
 
-    height: 64px;
+    height: 100px;
 
 }
 
@@ -115,7 +115,7 @@ article > a {
 
 
 #unknown{
-    max-width: 64px;
+    max-width: 100px;
 }
 
 .complete, .current {
@@ -126,7 +126,7 @@ article > a {
     color: gray;
 }
 .symbol {
-    font-size: 64px;
+    font-size: 100px;
     margin: 1rem;
 }
 main {

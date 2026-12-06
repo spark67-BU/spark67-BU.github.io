@@ -111,7 +111,7 @@ export default function Hobbies() {
     </p>
     <div className="travel-grid-container">
       <article className="travelcard">
-        <img className="travelConLogo" src={ax} />
+        <img className="travelConLogo" src={ax} alt="Anime Expo logo"/>
         <h3>Anime Expo</h3>
         <h4>Los Angeles, California</h4>
         <p>
@@ -121,7 +121,7 @@ export default function Hobbies() {
         </p>
       </article>
       <article className="travelcard">
-        <img className="travelConLogo" src={aboston} />
+        <img className="travelConLogo" src={aboston} alt="Anime Boston logo" />
         <h3>Anime Boston</h3>
         <h4>Boston, Massachusetts</h4>
         <p>
@@ -131,7 +131,7 @@ export default function Hobbies() {
         </p>
       </article>
       <article className="travelcard">
-        <img className="travelConLogo" src={anyc} />
+        <img className="travelConLogo" src={anyc} alt="anime nyc logo" />
         <h3>Anime NYC</h3>
         <h4>New York City, New York</h4>
         <p>
@@ -141,7 +141,7 @@ export default function Hobbies() {
         </p>
       </article>
       <article className="travelcard">
-        <img className="travelConLogo" src={twitchcon} />
+        <img className="travelConLogo" src={twitchcon} alt="twitch con logo" />
         <h3>Twitch Con</h3>
         <h4>San Diego, California</h4>
         <p>

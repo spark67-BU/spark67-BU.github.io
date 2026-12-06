@@ -15,6 +15,7 @@ export default function MyExperience() {
         <h3>Graduate</h3>
         <img
           id="BUSEAL"
+          className="seal"
           alt="the seal of boston university"
           src={BUSEAL}
         />
@@ -25,7 +26,7 @@ export default function MyExperience() {
       <article className="educationArticle" id="UndergraduateEducation2">
         <h3>Undergraduate</h3>
         <img
-          id="NCSUSEAL"
+          className="seal"
           alt="the seal of north carolina state university"
           src={NCSUSEAL}
         />
@@ -36,7 +37,7 @@ export default function MyExperience() {
       <article className="educationArticle" id="UndergraduateEducation1">
         <h3>Undergraduate</h3>
         <img
-          id="NCSUSEAL"
+          className="seal"
           alt="the seal of north carolina state university"
           src={NCSUSEAL}
         />
@@ -50,7 +51,7 @@ export default function MyExperience() {
   <div id="WorkExperience">
     <article className="employmentSection">
       <h3>Current</h3>
-      <img id="FIDELITYSEAL" src={fidelity} />
+      <img id="FIDELITYSEAL" className="seal" alt="fidelity logo" src={fidelity} />
       <h4>Fidelity Investments</h4>
 
       <p>Senior Software Engineer (January 2026-Present)</p>
@@ -62,7 +63,7 @@ export default function MyExperience() {
     <article className="employmentSection">
       <h3>Previous</h3>
         <img
-          id="NCSUSEAL"
+          className="seal"
           alt="the seal of north carolina state university"
           src={NCSUSEAL}
         />
@@ -76,7 +77,7 @@ export default function MyExperience() {
  
   <h2>Where Do I See Myself in 5-10 Years?</h2>
   <div id="futureGoals">
-    <article className="educationArticle" id="GraduateEducation">
+    <article className="educationArticle" >
       <h3>Educational Goal</h3>
       <img
         id="JHUSeal"
@@ -87,7 +88,7 @@ export default function MyExperience() {
       <h5>Computer Science Post Masters Certificate</h5>
       <h5 className="planned">Planned</h5>
     </article>
-    <article className="educationArticle" id="GraduateEducation">
+    <article className="educationArticle">
       <h3>Educational Goal</h3>
       <img
         id="Tufts"
@@ -97,7 +98,7 @@ export default function MyExperience() {
       <h4>Tufts University</h4>
       <h5>Masters in Philosophy</h5>
     </article>
-    <article className="educationArticle" id="GraduateEducation">
+    <article className="educationArticle" >
       <h3>Career Goal</h3>
       <p class="symbol">?</p>
       <h4>College or University</h4>
