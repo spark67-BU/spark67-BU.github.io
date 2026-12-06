@@ -13,7 +13,7 @@ export default function Footer() {
       </a>
     </li>
   </ul>
-  <img id="ratspin" alt="rat spinning" src={ratSpin}/>
+  <img id="ratspin" alt="rat spinning" loading="lazy" src={ratSpin}/>
 
 </footer>
 
