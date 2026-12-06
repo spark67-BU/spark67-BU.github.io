@@ -1,19 +1,19 @@
 
-import photo1 from "../../assets/photoGalleryFolder/1.jpg";
-import photo2 from "../../assets/photoGalleryFolder/2.jpg";
-import photo3 from "../../assets/photoGalleryFolder/3.jpg";
-import photo4 from "../../assets/photoGalleryFolder/4.jpg";
-import photo5 from "../../assets/photoGalleryFolder/5.jpg";
-import photo6 from "../../assets/photoGalleryFolder/6.jpg";
-import photo7 from "../../assets/photoGalleryFolder/7.jpg";
-import photo8 from "../../assets/photoGalleryFolder/8.jpg";
-import photo10 from "../../assets/photoGalleryFolder/10.jpg";
-import photo11 from "../../assets/photoGalleryFolder/11.jpg";
-import photo12 from "../../assets/photoGalleryFolder/12.jpg";
-import photo14 from "../../assets/photoGalleryFolder/14.jpg";
-import photo15 from "../../assets/photoGalleryFolder/15.jpg";
-import photo17 from "../../assets/photoGalleryFolder/17.png";
-import photo18 from "../../assets/photoGalleryFolder/18.png";
+import photo1 from "../../assets/photoGalleryFolder/compressedImages/1.jpg";
+import photo2 from "../../assets/photoGalleryFolder/compressedImages/2.jpg";
+import photo3 from "../../assets/photoGalleryFolder/compressedImages/3.jpg";
+import photo4 from "../../assets/photoGalleryFolder/compressedImages/4.jpg";
+import photo5 from "../../assets/photoGalleryFolder/compressedImages/5.jpg";
+import photo6 from "../../assets/photoGalleryFolder/compressedImages/6.jpg";
+import photo7 from "../../assets/photoGalleryFolder/compressedImages/7.jpg";
+import photo8 from "../../assets/photoGalleryFolder/compressedImages/8.jpg";
+import photo10 from "../../assets/photoGalleryFolder/compressedImages/10.jpg";
+import photo11 from "../../assets/photoGalleryFolder/compressedImages/11.jpg";
+import photo12 from "../../assets/photoGalleryFolder/compressedImages/12.jpg";
+import photo14 from "../../assets/photoGalleryFolder/compressedImages/14.jpg";
+import photo15 from "../../assets/photoGalleryFolder/compressedImages/15.jpg";
+import photo17 from "../../assets/photoGalleryFolder/compressedImages/17.jpg";
+import photo18 from "../../assets/photoGalleryFolder/compressedImages/18.jpg";
 
 export default function PhotoGallery() {
 
