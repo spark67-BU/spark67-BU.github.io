@@ -46,7 +46,7 @@ article {
         border-radius: 5px;
 }
 
-.In-Progress {
+h5.In-Progress {
     color:rgb(197, 168, 1);
     
 }
@@ -92,14 +92,14 @@ article > a {
 
 
 
-.completed:hover {
-  border-color: green;
+article.Complete:hover {
+  border-color: lightgreen;
 }
 .In-Progress:hover {
     border-color: yellow;
 }
-.expected:hover {
-    border-color: darkgray;
+article.expected:hover, article.Planned:hover {
+    border-color: grey;
 }
 
 
@@ -108,11 +108,11 @@ article > a {
     max-width: 100px;
 }
 
-.complete, .current, .Complete {
+h5.complete, h5.current, h5.Complete {
     color:green;
 }
 
-.planned {
+h5.Planned {
     color: gray;
 }
 .symbol {
