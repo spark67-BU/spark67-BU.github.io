@@ -3,48 +3,18 @@ import NCSUSEAL from '../../assets/ncsuseal.jpg'
 import fidelity from '../../assets/fidelity.png'
 import tufts from '../../assets/Tufts_univ_blue.png'
 import jhu from '../../assets/jhu.png'
+import { EducationCard } from './educationCard'
+// used this trick to set up the iconurls properly: https://forum.freecodecamp.org/t/best-way-to-pass-icon-img-urls-in-react-as-props/307917/2
 export default function MyExperience() {
-
     return(
         <main>
   <h1>Professional Qualifications</h1>
   <h2> Education</h2>
   <div>
     <div id="education">
-      <article className="educationArticle in-progress" id="GraduateEducation">
-        <h3>Graduate</h3>
-        <img
-          id="BUSEAL"
-          className="seal"
-          alt="the seal of boston university"
-          src={BUSEAL}
-        />
-        <h4>Boston University</h4>
-        <h5>Masters in Software Development</h5>
-        <h5 className="inprogress">In Progress</h5>
-      </article>
-      <article className="educationArticle completed" id="UndergraduateEducation2">
-        <h3>Undergraduate</h3>
-        <img
-          className="seal"
-          alt="the seal of north carolina state university"
-          src={NCSUSEAL}
-        />
-        <h4>North Carolina State University</h4>
-        <h5>Bachelors in Philosophy (2023)</h5>
-        <h5 className="complete">Complete</h5>
-      </article>
-      <article className="educationArticle completed" id="UndergraduateEducation1">
-        <h3>Undergraduate</h3>
-        <img
-          className="seal"
-          alt="the seal of north carolina state university"
-          src={NCSUSEAL}
-        />
-        <h4>North Carolina State University</h4>
-        <h5>Bachelors in Computer Science (2021)</h5>
-        <h5 className="complete">Complete</h5>
-      </article>
+      <EducationCard iconUrl={BUSEAL} type= "Graduate" institutionName="Boston University" degreeType="Masters in Software Engineering" status= "In-Progress" />
+      <EducationCard iconUrl={NCSUSEAL} type= "Undergraduate" institutionName="North Carolina State University" degreeType="Bachelors in Philosophy (2023)" status= "Complete" />
+      <EducationCard iconUrl={NCSUSEAL} type= "Undergraduate" institutionName="North Carolina State University" degreeType="Bachelors in Computer Science (2021)" status= "Complete" />
     </div>
   </div>
   <h2>Employment</h2>
@@ -77,27 +47,9 @@ export default function MyExperience() {
  
   <h2>Where Do I See Myself in 5-10 Years?</h2>
   <div id="futureGoals">
-    <article className="educationArticle expected" >
-      <h3>Educational Goal</h3>
-      <img
-        id="JHUSeal"
-        alt="the seal of Johns Hopkins University"
-        src={jhu}
-      />
-      <h4>Johns Hopkins University</h4>
-      <h5>Computer Science Post Masters Certificate</h5>
-      <h5 className="planned">Planned</h5>
-    </article>
-    <article className="educationArticle expected" >
-      <h3>Educational Goal</h3>
-      <img
-        id="Tufts"
-        alt="the logo of Tufts university"
-        src={tufts}
-      />
-      <h4>Tufts University</h4>
-      <h5>Masters in Philosophy</h5>
-    </article>
+      <EducationCard iconUrl={jhu} type= "Educational Goal" institutionName="Johns Hopkins University" degreeType="Computer Science Post-Masters Certificate" status= "Planned" />
+      <EducationCard iconUrl={tufts} type= "Educational Goal" institutionName="Tufts University" degreeType="Masters in Philosophy" status= "Planned" />
+
     <article className="educationArticle expected" >
       <h3>Career Goal</h3>
       <p class="symbol">?</p>

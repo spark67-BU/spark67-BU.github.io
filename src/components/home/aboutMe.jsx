@@ -6,7 +6,7 @@ export default function AboutMe() {
   <img
     alt="Photo of Sean Park in his graduation robes, 2023."
     id="aboutMePhoto"
-    src={graduationPhoto}
+    src={graduationPhoto} loading="lazy"
   />
   <p>
     I am a 27 year old software developer in Raleigh, North Carolina. I

@@ -13,6 +13,8 @@ Migrating my HTML/JS/CSS code to React + vite: https://dev.to/werliton/migrating
 
 https://www.toptal.com/designers/htmlarrows/symbols/
 
+https://www.freecodecamp.org/news/mailto-link-how-to-make-an-html-email-link-example-code/
+
 Copilot (Fusion, Free tier) was used to ask questions about certain behaviors of my code (e.g. why does my nav bar thicken when modifying viewport width), general outline on how to convert my project to a React + Vite project, and how to do minor things (e.g. centering some elements). The only time Copilot was used to directly modify any files was to rename image filenames (e.g. 1-18.jpg) and to update the gallery imports to avoid trivial, repetitive tasks. The most significant use was to understand how to set up the necessary files to set up and deploy my project to github pages (which required more than the default github pages step-by-step documentation) with the necessary yaml files and etc. to set up Github Actions.
 
 

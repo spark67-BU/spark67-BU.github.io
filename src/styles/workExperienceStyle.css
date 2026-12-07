@@ -2,7 +2,6 @@
 
 .seal , #FIDELITYSEAL, #JHUSeal {
     margin: 1rem;
-    width: 100px;
     height: 100px;
 }
 
@@ -47,7 +46,7 @@ article {
         border-radius: 5px;
 }
 
-.inprogress {
+.In-Progress {
     color:rgb(197, 168, 1);
     
 }
@@ -81,12 +80,7 @@ main {
   justify-content: center;
 }
 
-#Tufts {
-    margin: 1rem;
 
-    height: 100px;
-
-}
 
 article > a {
     margin-top: 1rem;
@@ -101,7 +95,7 @@ article > a {
 .completed:hover {
   border-color: green;
 }
-.in-progress:hover {
+.In-Progress:hover {
     border-color: yellow;
 }
 .expected:hover {
@@ -114,7 +108,7 @@ article > a {
     max-width: 100px;
 }
 
-.complete, .current {
+.complete, .current, .Complete {
     color:green;
 }
 
