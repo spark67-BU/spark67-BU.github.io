@@ -374,3 +374,50 @@ The fix is to select the corresponding full-size image from its import directly,
 Copilot Fusion (gpt-6-luna) • 0.2 credits
 •
 10
+
+
+why doesnt my name/emailValidation functions work? one of the errors im getting is Uncaught TypeError: Cannot set properties of null (setting 'innerHTML')
+
+10:54 PM
+
+
+
+
+
+The error is because the validation code tries to write to an element that is null.
+
+In contactFormComponent.jsx:10-12, the component calls document.getElementById at the top level, as soon as the module is imported. But React hasn’t rendered the form yet—the render happens later in contactform.jsx:9-12—so those lookups return null. When a validation function then assigns to .innerHTML, it throws the error you’re seeing. The email message lookup is also affected.
+
+There are additional name-field mismatches: the JSX renders one input and one message element with the ID errorMessageName (contactFormComponent.jsx:70-77), but the validation function looks for erorMessageFirstName (contactFormComponent.jsx:31). Those IDs don’t match, and there is no separate last-name field/message in the rendered form.
+
+Even after fixing the null lookups and IDs, the name rule accepts only letters, so the placeholder’s "FirstName LastName" format—with a space—will fail. The email rule is also quite restrictive and may reject otherwise valid addresses.
+
+In short: this is primarily a timing and element-ID mismatch, not a GitHub Pages issue. In React, validation messages are generally best rendered from component state rather than written into the DOM with innerHTML.
+
+10:54 PM
+•
+Copilot Fusion (gpt-6-luna) • 0.3 credits
+•
+11s
+
+I am having an issue with the "myfullresume" button for the myExperience page, where locally it refers to the pdf successfully, but when clicking the button on https://spark67-bu.github.io/myExperience.html, I get a 404
+
+11:14 PM
+
+
+
+
+
+
+
+I confirmed the deployed page links to a PDF URL that returns 404. The likely cause is that the PDF isn’t being included in Vite’s production output.
+
+The resume link in myExperience.jsx:61 points to ../documents/SeanParkResume.pdf. On the deployed page, that resolves to /documents/SeanParkResume.pdf. Although the PDF exists in your project’s documents folders, Vite doesn’t automatically copy arbitrary project-root files into the built site. Locally, the dev server can serve the file directly, which explains why it works there.
+
+To make it available after deployment, put the PDF in Vite’s public/documents directory so it gets copied into the build, or import it into the app so Vite includes it as an asset. The existing relative link is not enough to ensure the PDF is deployed.
+
+11:15 PM
+•
+Copilot Fusion (gpt-6-luna) • 0.2 credits
+•
+13s
