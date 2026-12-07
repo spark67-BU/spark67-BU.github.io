@@ -98,7 +98,7 @@ article.Complete:hover {
 .In-Progress:hover {
     border-color: yellow;
 }
-article.expected:hover article.Planned:hover {
+article.expected:hover, article.Planned:hover {
     border-color: grey;
 }
 
