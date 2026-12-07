@@ -15,6 +15,8 @@ https://www.toptal.com/designers/htmlarrows/symbols/
 
 https://www.freecodecamp.org/news/mailto-link-how-to-make-an-html-email-link-example-code/
 
+Form Validation Techniques from https://onlinecampus.bu.edu/ultra/courses/_280002_1/document/_18645458_1?linkContentId=_18645458_1
+
 Copilot (Fusion, Free tier) was used to ask questions about certain behaviors of my code (e.g. why does my nav bar thicken when modifying viewport width), general outline on how to convert my project to a React + Vite project, and how to do minor things (e.g. centering some elements). The only time Copilot was used to directly modify any files was to rename image filenames (e.g. 1-18.jpg) and to update the gallery imports to avoid trivial, repetitive tasks. The most significant use was to understand how to set up the necessary files to set up and deploy my project to github pages (which required more than the default github pages step-by-step documentation) with the necessary yaml files and etc. to set up Github Actions.
 
 
@@ -421,3 +423,30 @@ To make it available after deployment, put the PDF in Vite’s public/documents 
 Copilot Fusion (gpt-6-luna) • 0.2 credits
 •
 13s
+
+without outputting any code- I am attempting to type into my input box, but its not allowing any value to be inputted. whats going on?
+
+4:35 PM
+The inputs are controlled by React, but the component stores their values under different names than the ones it updates. For example, the name field displays nameData, while typing updates nameField. Since the displayed value never changes, React keeps showing the empty string—so it looks like typing is blocked. The same mismatch affects the email and reason fields in contactFormComponent.jsx.
+
+Separately, the Submit button is configured not to submit the form, so submission won’t run either. I haven’t changed anything.
+
+4:35 PM
+8s
+•
+Copilot Fusion (gpt-6-luna) • 0.2 credits
+how would someone toggle the hidden attribute using react?
+
+5:15 PM
+
+
+
+
+
+
+
+
+
+Use a React state value to represent whether the element is hidden, then bind that value to the element’s hidden attribute. When an event occurs—such as a successful form submission—update the state; React rerenders and updates the attribute.
+
+For your message element, start with it hidden, then change the state to show it when you want the message displayed. The hidden attribute is active when its value is true.
