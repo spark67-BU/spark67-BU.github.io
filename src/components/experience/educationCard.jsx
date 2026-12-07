@@ -1,6 +1,6 @@
 export function EducationCard({iconUrl, type, institutionName, degreeType, status}) {
     return (
-              <article className="educationArticle ">
+              <article className={`educationArticle ${status}`}>
                 <h3>{type}</h3>
                 <img
                   className="seal"
