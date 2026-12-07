@@ -53,10 +53,10 @@ export default function Hobbies() {
     </div>
     <div className="gamingArticle" id="EVEOnline">
       <div className="multiLogo">
-        <img alt="Eve Online logo" src={eveOnline} />
+        <img alt="Eve Online logo" src={eveOnline} loading="lazy" />
         <img
           alt="Logo of the in-game alliance Pandemic Horde"
-          src={ph}
+          src={ph} loading="lazy"
         />
       </div>
       <article>
@@ -78,7 +78,7 @@ export default function Hobbies() {
       </article>
     </div>
     <div className="gamingArticle" id="planetside2">
-      <img alt="Arena Breakout:Infinite logo" src={abi} />
+      <img alt="Arena Breakout:Infinite logo" src={abi} loading="lazy" />
       <article>
         <h3 className="gamingArticleHeader" id="ArenaBreakoutInfinite">
           Arena Breakout Infinite
@@ -91,7 +91,7 @@ export default function Hobbies() {
       </article>
     </div>
     <div className="gamingArticle" id="minecraft">
-      <img alt="Minecraft logo" src={minecraftLogo} />
+      <img alt="Minecraft logo" src={minecraftLogo} loading="lazy" />
       <article>
         <h3 className="gamingArticleHeader" id="minecraftHeader">
           Minecraft
@@ -111,7 +111,7 @@ export default function Hobbies() {
     </p>
     <div className="travel-grid-container">
       <article className="travelcard">
-        <img className="travelConLogo" src={ax} alt="Anime Expo logo"/>
+        <img className="travelConLogo" loading="lazy" src={ax} alt="Anime Expo logo"/>
         <h3>Anime Expo</h3>
         <h4>Los Angeles, California</h4>
         <p>
@@ -121,7 +121,7 @@ export default function Hobbies() {
         </p>
       </article>
       <article className="travelcard">
-        <img className="travelConLogo" src={aboston} alt="Anime Boston logo" />
+        <img className="travelConLogo" loading="lazy" src={aboston} alt="Anime Boston logo" />
         <h3>Anime Boston</h3>
         <h4>Boston, Massachusetts</h4>
         <p>
@@ -131,7 +131,7 @@ export default function Hobbies() {
         </p>
       </article>
       <article className="travelcard">
-        <img className="travelConLogo" src={anyc} alt="anime nyc logo" />
+        <img className="travelConLogo" loading="lazy" src={anyc} alt="anime nyc logo" />
         <h3>Anime NYC</h3>
         <h4>New York City, New York</h4>
         <p>
@@ -141,7 +141,7 @@ export default function Hobbies() {
         </p>
       </article>
       <article className="travelcard">
-        <img className="travelConLogo" src={twitchcon} alt="twitch con logo" />
+        <img className="travelConLogo" loading="lazy" src={twitchcon} alt="twitch con logo" />
         <h3>Twitch Con</h3>
         <h4>San Diego, California</h4>
         <p>
