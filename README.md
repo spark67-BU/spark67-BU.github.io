@@ -355,3 +355,22 @@ Remove or override the page-specific h1 margins too, or those rules may take pre
 11/29/2026, 10:46 PM • 27s
 •
 Copilot Fusion (gpt-6-luna) • 0.9 credits
+
+
+Without providing code- I am having an issue where when I run my website locally, the expandPhoto is able to properly set the expandedImage.src to the fullImage counterpart. However, when I deploy it to github pages, it only refers to the compressedImage version. I believe this is an issue where the fullImage folder is not imported at all when set up in github pages. Am I on the right track?
+
+6:10 PM
+
+
+
+You’re partly on the right track: the full-size files may not be included in the deployed build, but the likely cause is how expandPhoto finds them—not a GitHub Pages rule excluding the folder.
+
+In photoGalleryCarousel.jsx:39, the code replaces "compressedImages" in the clicked image’s src. That can work locally, where Vite’s development URLs retain the source folder path. In a production build, Vite rewrites imported images to generated asset URLs, which typically no longer contain "compressedImages". So the replacement leaves the URL pointing at the compressed image. The full-size images are imported in that file, but those imported variables aren’t used; the production build may omit them as a result.
+
+The fix is to select the corresponding full-size image from its import directly, rather than deriving its URL from the compressed image’s URL. Also, base: '/' in vite.config.js:7 is appropriate for a spark67-BU.github.io user site, so it’s unlikely to be the issue here.
+
+6:10 PM
+•
+Copilot Fusion (gpt-6-luna) • 0.2 credits
+•
+10

@@ -72,7 +72,7 @@ export default function Hobbies() {
         </p>
         <p>
           During my time, I took part in the Guiness World Record breaking
-          Battle of FWST-8!{" "}
+          Battle of FWST-8!
         </p>
         <a href="https://www.guinnessworldrecords.com/news/2020/10/eve-onlines-record-breaking-fury-at-fwst-8">
           Fury at FWST-8
