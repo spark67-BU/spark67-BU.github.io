@@ -3,40 +3,37 @@
 form {
     display: flex;
     font-size: 28px;
-    background-color: bisque;
+    background-color: darkred;
     border-radius: 5px;
-    border: 1px solid;
     justify-content: center;
     padding: 1rem;
     flex-direction: column;
     margin: 0.5rem auto;
-    max-width:800px;
-}
-
-main {
-    min-height: 100vh;
+    max-width: 500px;
 }
 
 
 label {
     text-align: center;
+    font-size: 20px;
 }
 
 input {
     font-size: 20px;
-    
+    width:100%
 }
 
 textarea {
     min-width: 20rem;
     min-height: 10rem;
     font-size: 20px;
+    width: 100%;
 }
 
 
 
-div {
-    padding: 0 0 1rem;
+form > div {
+    padding:  1rem;
 }
 
 #submitMessage {
@@ -45,4 +42,23 @@ div {
 }
 main {
     min-height: 100vh;
+}
+
+.InputSection {
+    border: 1px solid white;
+    border-radius: 5px;
+    background-color: white;
+    margin: 0.5rem;
+    box-shadow: 2px 4px 4px rgba(0, 0, 0, 0.37);
+}
+
+.buttonSubmit {
+    align-self: center;
+}
+
+#submitForm{
+    width:100px;
+    height:36px;
+    font-size: 20px;
+    border-radius: 5px;
 }
