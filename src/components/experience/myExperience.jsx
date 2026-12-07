@@ -58,7 +58,7 @@ export default function MyExperience() {
     </article>
   </div>
   <div class="ending">
-    <a id="resumeButton" href="../public/documents/SeanParkResume.pdf">My Full Resume</a>
+    <a id="resumeButton" href="/documents/SeanParkResume.pdf">My Full Resume</a>
   </div>
 </main>
 
