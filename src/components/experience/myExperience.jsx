@@ -12,7 +12,7 @@ export default function MyExperience() {
   <h2> Education</h2>
   <div>
     <div id="education">
-      <EducationCard iconUrl={BUSEAL} type= "Graduate" institutionName="Boston University" degreeType="Masters in Software Engineering" status= "In-Progress" />
+      <EducationCard iconUrl={BUSEAL} type= "Graduate" institutionName="Boston University" degreeType="Masters in Software Development" status= "In-Progress" />
       <EducationCard iconUrl={NCSUSEAL} type= "Undergraduate" institutionName="North Carolina State University" degreeType="Bachelors in Philosophy (2023)" status= "Complete" />
       <EducationCard iconUrl={NCSUSEAL} type= "Undergraduate" institutionName="North Carolina State University" degreeType="Bachelors in Computer Science (2021)" status= "Complete" />
     </div>
