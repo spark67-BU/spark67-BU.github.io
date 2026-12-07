@@ -111,6 +111,17 @@ const regexName = /^[a-zA-Z]{2,}$/;
       </div>
     </form>
   </div>
+  <div className="fake-captcha">
+    <p>Are you a real human?</p>
+      <div id="data-box">
+
+
+      </div>
+      <div id="drop-zone">
+
+      </div>
+
+  </div>
   <div id="submitMessage" className="finalMessage" hidden />
 </main>
 
