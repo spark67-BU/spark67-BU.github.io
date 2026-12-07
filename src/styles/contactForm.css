@@ -62,3 +62,10 @@ main {
     font-size: 20px;
     border-radius: 5px;
 }
+
+#submitMessage {
+    font-size: 24px;
+    max-width: 500px;
+        margin: 0.5rem auto;
+justify-content: center;
+}
