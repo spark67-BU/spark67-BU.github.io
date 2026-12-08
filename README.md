@@ -2,6 +2,54 @@
 
 ## CS601 Fall 2026 02 Term Project submission
 
+The goal of this project is to provide a first impression of me and my general personality, as well as my professional credentials.
+
+## Code Layout
+
+vite.config.js: configures page directories
+
+contactForm.html: html page for the contact me form. Refers to the React components in src/components/common, src/components/contactForm
+
+index.html: html page for the landing page. Refers to the React components in src/components/common, src/components/home
+
+myExperience.html: html page for my professional credentials page. Refers to the React components in src/components/common,  src/components/experience
+
+myHobbies.html: html page for my hobbies page. Refers to the React components in src/components/common,  src/components/hobbies
+
+photoGallery.html: html page for my photos page. Refers to the React components in src/components/common, src/components/photoGallery
+
+.github>workflows: yaml code for deploying my project as a github page. uses github actions
+
+public>documents: contains my resume pdf
+
+src>assets: contains all images used for the webpage
+
+src>components: stores all React components
+
+src>styles: stores all css stylesheets
+
+src>components>contactform.jsx: jsx that calls all components required to render the contact form page
+
+src>components>index.jsx: jsx that calls all components required to render the home page
+
+src>components>myHobbies.jsx: jsx that calls all components required to render the myHobbies page
+
+src>components>photoGallery.jsx: jsx that calls all components required to render the photoGalleryPage
+
+src>components>professionalExperience.jsx: jsx that calls all components required to render the photoGalleryPage
+
+src>components>common: contains footer and header components
+
+src>components>contactForm: contains contactFormComponent.jsx, which contains the contact me form page
+
+src>components>experience: contains myExperience.jsx, which has multiples of educationCard.jsx to display info about my education and work experience
+
+src>components>hobbies: contains hobbies.jsx for my hobbies page, which has multiples of travelCard.jsx to display info about my trips to conventions. travelCard.jsx pulls from travelData.jsx
+
+src>home: contains aboutMe.jsx that provides a short biography about me. hero,jsx is the hero section landing page
+
+src>photoGallery: contains photoGalleryCarousel.jsx, which is the page for my photo gallery
+
 ## Resources
 Photo Gallery: based on https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Overflow/Carousels and https://www.w3schools.com/howto/howto_js_tab_img_gallery.asp*/
 
@@ -274,12 +322,13 @@ For your spark67-BU.github.io user site, deploy the contents of portfolioProject
 
 In vite.config.js, change:
 
-
+base: "/portfolioProject/",
 to:
 
-
+base: "/",
 Then build and deploy from portfolioProject:
-
+npm install --save-dev gh-pages
+npm run deploy
 
 Your package.json already has deploy: "gh-pages -d dist", so that publishes the built files to the gh-pages branch root. In GitHub, set Settings → Pages → Deploy from a branch → gh-pages → /(root). After deployment, the site root / should load index.html; the other Vite HTML entries will be at paths like /myExperience.html.
 
@@ -288,6 +337,7 @@ Your package.json already has deploy: "gh-pages -d dist", so that publishes the 
 •
 Copilot Fusion (gpt-6-luna) • 0.1 credits
 
+what if I dont want refer to gh-pages branch? the current working branch is migration-to-react-vite
 
 You can keep migration-to-react-vite as your source branch and deploy with GitHub Actions—no gh-pages branch is needed.
 
@@ -295,7 +345,46 @@ In vite.config.js, set base: "/" so assets resolve from the root of your spark67
 In GitHub, go to Settings → Pages → Build and deployment and choose GitHub Actions.
 Add .github/workflows/deploy.yml to build on pushes to migration-to-react-vite and publish portfolioProject/dist.
 For example:
+name: Deploy portfolio
 
+on:
+  push:
+    branches: [migration-to-react-vite]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: portfolioProject/package-lock.json
+      - run: npm ci
+        working-directory: portfolioProject
+      - run: npm run build
+        working-directory: portfolioProject
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: portfolioProject/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
 
 This publishes the built index.html at /. Your package.json gh-pages deploy script won’t be used with this setup.
 
@@ -308,7 +397,13 @@ Copilot Fusion (gpt-6-luna) • 0.2 credits
 GitHub’s built-in pages-build-deployment workflow doesn’t run npm run build; it publishes static files already present in the selected branch’s root or docs folder. Since your Vite project is nested under portfolioProject, use the repository-root docs folder for the built site:
 
 In vite.config.js, keep base: '/' and add outDir to the build options:
-
+build: {
+  outDir: '../docs',
+  emptyOutDir: true, // Use only if docs contains generated site files
+  rollupOptions: {
+    // keep your existing inputs
+  },
+},
 
 From portfolioProject, run npm run build. This generates docs/index.html and the other built pages at the repository root.
 
@@ -327,10 +422,12 @@ for the deploy.yml file, what is ${{ steps.deployment.outputs.page_url }} suppos
 1 day
 11/29/2026, 9:39 PM
 ${{ steps.deployment.outputs.page_url }} is a GitHub Actions expression that reads the URL returned by the deploy step. In your workflow, it matches this step:
-
+- id: deployment
+  uses: actions/deploy-pages@v4
 
 It’s used in environment.url so GitHub can display a link to the deployed site. Leave it as-is; it isn’t a value you need to fill in manually. If you change the step’s id, update steps.deployment to match.${{ steps.deployment.outputs.page_url }} is a GitHub Actions expression that reads the URL returned by the deploy step. It matches:
-
+- id: deployment
+  uses: actions/deploy-pages@v4
 
 It lets GitHub show the deployed site URL in the workflow’s environment details. Leave it as-is; you don’t need to enter a URL manually. If you change the step’s id, update steps.deployment to match.
 
@@ -344,7 +441,7 @@ is the cache-dependency-path correct?
 1 day
 11/29/2026, 10:12 PM
 No. Your lockfile is at the repository root, so set the cache path to package-lock.json (or omit it; that’s the default):
-
+cache-dependency-path: package-lock.json
 
 There are two related path issues in deploy.yml: GitHub only recognizes workflows in .github/workflows/ (plural), and your project files are at the repository root, not in a spark67-BU.github.io subfolder. Move the workflow to .github/workflows/deploy.yml, remove the working-directory: spark67-BU.github.io settings, and upload dist rather than spark67-BU.github.io/dist.
 
