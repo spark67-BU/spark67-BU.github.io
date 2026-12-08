@@ -35,7 +35,7 @@ img {
 
 /*This css trick came from https://css-tricks.com/fixed-background-effect/*/
 #worldofwarcraft {
-    background-image: url("../assets/ascension.jpg");
+    background-image: url("../assets/ascension.webp");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center; 
@@ -43,7 +43,7 @@ img {
 }
 
 #EVEOnline {
-    background-image: url("../assets/titans.jpeg");
+    background-image: url("../assets/titans.webp");
       background-repeat: no-repeat;
   background-size: cover;
   background-position: center; 
@@ -51,7 +51,7 @@ img {
 }
 
 #minecraft {
-    background-image: url("../assets/minecraftBackground.jpg");
+    background-image: url("../assets/minecraftBackground.webp");
       background-repeat: no-repeat;
   background-size: cover;
   background-position: center; 
@@ -59,7 +59,7 @@ img {
 }
 
 #planetside2 {
-        background-image: url("../assets/arenabreakoutinfinite.jpg");
+        background-image: url("../assets/arenabreakoutinfinite.webp");
       background-repeat: no-repeat;
   background-size: cover;
   background-position: center; 
