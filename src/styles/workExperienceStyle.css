@@ -11,11 +11,6 @@ article {
 }
 
 
-/* h1 {
-    max-width: 600px;
-    align-self: center;
-} */
-
 #education {
     display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 400px)) ;
@@ -99,7 +94,7 @@ article.Complete:hover {
     border-color: yellow;
 }
 article.expected:hover, article.Planned:hover {
-    border-color: grey;
+    border-color: lightgray;
 }
 
 

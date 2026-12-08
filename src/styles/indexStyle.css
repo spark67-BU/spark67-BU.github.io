@@ -10,10 +10,22 @@
 	justify-content: center;
 	align-items: center;
 	padding: 2rem;
-	background-image: url("../assets/photoGalleryFolder/fullImage/16.jpg");
 	background-repeat: no-repeat;
 	background-position:center;
 	background-size: auto 190vh  ;
+}
+
+@media screen and (max-width: 600px) {
+	 .hero {
+	background-image: url("../assets/photoGalleryFolder/compressedImages/16mobile.webp");
+	 }
+}
+
+@media screen and (min-width: 601px) {
+	 .hero {
+	background-image: url("../assets/photoGalleryFolder/compressedImages/16.webp");
+
+	 }
 }
 
 h1 {
@@ -57,20 +69,3 @@ p {
 	font-size: 20px;
 }
 
-/* 
-
-.sliding-background {
-  background: url("../img/titans.jpeg") repeat-x;
-  height: 2000px;
-  width: 5076px;
-  animation: slide 60s linear infinite;
-}
-
-@keyframes slide{
-  0% {
-    transform: translate3d(0, 0, 0);
-  }
-  100% {
-    transform: translate3d(-1692px, 0, 0);
-  }
-} */

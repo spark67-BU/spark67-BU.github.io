@@ -1,10 +1,5 @@
 
 
-/* .photoGallery {
-
-    
-} */
-
 
 #photoCarouselPreview {
   min-height: 25vh;
@@ -22,18 +17,12 @@
     border-radius: 5px;
 }
 
-#photoCarouselContainer {
-}
-/* ul {
-
-} */
 
 li {
   scroll-snap-align: center;
   align-self: center;
 }
-.imageslide {
-}
+
 .imageslide:hover {
     zoom: 1.2;
 }
@@ -41,7 +30,7 @@ li {
 
 
 #imageFocus {
-    max-width: 80%;
+    max-width: 90%;
     max-height: 75vh;
     align-self: center;
     border-radius: 5px;
@@ -50,7 +39,7 @@ li {
 
 #fullImageContainer {
     min-height: 50vh;
-        text-align: center;
+    text-align: center;
 
 }
 

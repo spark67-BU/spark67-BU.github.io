@@ -6,22 +6,14 @@ section {
   background: oldlace;
 }
 
-/* article {
-  height: 100vh;
-  display: flex;
-} */
 
-/* #worldofwarcraft {
-    background-image: url(../img/ascension.jpg);
-    background-repeat: no-repeat;
-  	background-position: center;
-} */
 
 .gamingArticle {
   height: 100vh;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
+  background-attachment: fixed;
 
   display: flex;
   align-items: center;      
@@ -35,35 +27,27 @@ img {
 
 /*This css trick came from https://css-tricks.com/fixed-background-effect/*/
 #worldofwarcraft {
-    background-image: url("../assets/ascension.jpg");
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center; 
-  background-attachment: fixed;
+    background-image: url("../assets/ascension.webp");
+   cursor: url('https://cdn.cursors-4u.net/previews/world-of-warcraft-wow-hand-armor-0d67e864-32.webp') 32 32, auto;
+
 }
 
 #EVEOnline {
-    background-image: url("../assets/titans.jpeg");
-      background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center; 
-  background-attachment: fixed;
+    background-image: url("../assets/titans.webp");
+     cursor: url('../assets/Combatlog.png') 32 32, auto;
+
 }
 
 #minecraft {
-    background-image: url("../assets/minecraftBackground.jpg");
-      background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center; 
-  background-attachment: fixed;
+    background-image: url("../assets/minecraftBackground.webp");
+  cursor: url('../assets/minecraftpickaxe.png') 32 32, auto;
+
 }
 
 #planetside2 {
-        background-image: url("../assets/arenabreakoutinfinite.jpg");
-      background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center; 
-  background-attachment: fixed;
+        background-image: url("../assets/arenabreakoutinfinite.webp");
+  cursor: url('../assets/Regen_Injection.webp') 16 16, auto;
+
 }
 
 .gamingArticle article {
@@ -82,26 +66,10 @@ article > p {
   max-width: 256px;
 }
 
-#worldofwarcraft:hover {
-   cursor: url('https://cdn.cursors-4u.net/previews/world-of-warcraft-wow-hand-armor-0d67e864-32.webp') 32 32, auto;
-  
-}
+
 .wowicon:hover {
    cursor: url('https://cdn.cursors-4u.net/previews/world-of-warcraft-wow-glowing-hand-armor-d297a8ec-32.webp') 32 32, auto;
 
-}
-
-#EVEOnline:hover {
-     cursor: url('../assets/Combatlog.png') 32 32, auto;
-
-}
-
-#minecraft{
-  cursor: url('../assets/minecraftpickaxe.png') 32 32, auto;
-}
-
-#planetside2:hover {
-  cursor: url('../assets/Regen_Injection.webp') 16 16, auto;
 }
 
 

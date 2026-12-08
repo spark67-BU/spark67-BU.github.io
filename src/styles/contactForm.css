@@ -20,14 +20,14 @@ label {
 
 input {
     font-size: 20px;
-    width:100%
+    width:90%
 }
 
 textarea {
-    min-width: 20rem;
+    min-width: 15rem;
     min-height: 10rem;
     font-size: 20px;
-    width: 100%;
+    max-width: 425px;
 }
 
 
@@ -68,4 +68,20 @@ main {
     max-width: 500px;
         margin: 0.5rem auto;
 justify-content: center;
+}
+
+
+
+.errorMessage {
+    color: red;
+}
+
+.postSubmission {
+    display:flex;
+    flex-direction: column;
+}
+
+.postSubmission > img {
+    max-width: 300px;
+    align-self: center;
 }

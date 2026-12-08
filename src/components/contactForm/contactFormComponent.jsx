@@ -1,7 +1,9 @@
 import {useState} from 'react'
-
+import { createElement } from 'react';
+import uniCatSpin from '../../assets/unicatspin.gif'
+import umiCatSpin from '../../assets/umicatspin.gif'
+//Since React Forms was not covered in our live lecture, I referred to the Module 6 code and walkthrough for this.
 export default function ContactFormComponent() {
-  var formHidden = false;
 
 const [formData, setFormData] = useState({
     nameData: '',
@@ -14,34 +16,57 @@ const [errors, setErrors] = useState({
     paragraphData: ''
 });
 
+
+
+
 const [hidden, setHidden] = useState(false);
+const [validity, setValidity] = useState({
+  nameValid: false,
+  emailValid: false,
+  paragraphValid:false
+});
 //Email regex
 const regexEmail = /^[a-zA-Z0-9]+[@][a-zA-Z0-9]+[.][a-zA-Z0-9]+$/;
 
 //regex for name 
 const regexName = /^[a-zA-Z]{2,}$/;
-const regexParagraph = /^[a-zA-Z0-9]{2,}$/;
+const regexParagraph = /^[\s\S]{1,}$/;
 
   const emailValidation = (email) => {
     if( !regexEmail.test(email)) {
+                  setValidity(prev => ({ ...prev, ["emailValid"]: false }))
+
     return "Please enter a valid email address. format: example@example.com"
     }
+            setValidity(prev => ({ ...prev, ["emailValid"]: true }))
+
     return null
   }
     const nameValidation = (name) => {
 
     if( !regexName.test(name)) {
-      return "Please enter a name. Requires 2 or more characters"
+            setValidity(prev => ({ ...prev, ["nameValid"]: false }))
+
+      return "Please enter a name. Requires 2 or more characters, alphabetic ONLY."
 
     }
+          setValidity(prev => ({ ...prev, ["nameValid"]: true }))
+
           return null;    
 
   }
   const paragraphValidation = (paragraph) => {
 
-    if( !regexParagraph.test(paragraph)) {
+    if(paragraph.length <= 0) {
       return "please put down a reason as to why you are contacting me."
     }
+    if( !regexParagraph.test(paragraph)) {
+                  setValidity(prev => ({ ...prev, ["paragraphValid"]: false }))
+
+      return "It seems you have inputted a unacceptable character, which should be impossible. How did you do it?"
+    }
+              setValidity(prev => ({ ...prev, ["paragraphValid"]: true }))
+
               return null;    
   }
   
@@ -50,9 +75,9 @@ const regexParagraph = /^[a-zA-Z0-9]{2,}$/;
          
          if(name === "nameData") {
                     const error = nameValidation(value);
-
           setFormData(prev => ({ ...prev, [name]: value }));
          setErrors(prev => ({ ...prev, [name]: error }));
+         
          } else if(name ==="emailData") {
                     const error = emailValidation(value);
 
@@ -95,6 +120,8 @@ const regexParagraph = /^[a-zA-Z0-9]{2,}$/;
                 setHidden(true);
                }
      }
+
+
 
     return(
         <main>
@@ -148,6 +175,9 @@ const regexParagraph = /^[a-zA-Z0-9]{2,}$/;
           id="submitForm"
           className="submitButton"
            onClick={handleSubmit}
+           disabled={
+            (validity["nameValid"] === false || validity["emailValid"] === false || validity["paragraphValid"] === false )
+           }
         >
           Submit
         </button>
@@ -155,7 +185,12 @@ const regexParagraph = /^[a-zA-Z0-9]{2,}$/;
       </div>
     </form>
   </div>
-  <h2 id="submitMessage" className="finalMessage" hidden = {!hidden}>{`Thank you ${formData["nameData"]} for reaching out to me. I will be looking out for an email from ${formData["emailData"]} with the content ${formData["paragraphData"]}. Please wait for a reply from SeanPark.Contact@pm.me`}</h2> 
+  
+  <div className="postSubmission" >
+  <h2 id="submitMessage" className="finalMessage"hidden = {!hidden} >{`Thank you ${formData["nameData"]} for reaching out to me. I will be looking out for an email from ${formData["emailData"]} with content ${formData["paragraphData"]}. Please wait for a reply from SeanPark.Contact@pm.me`}</h2> 
+  <img src={uniCatSpin}hidden = {!hidden} />
+  <img src={umiCatSpin} hidden = {!hidden}/>
+</div>
 </main>
 
     )
