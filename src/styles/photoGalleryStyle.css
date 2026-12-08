@@ -1,26 +1,24 @@
-
-
-
 #photoCarouselPreview {
-  min-height: 25vh;
-  display: flex;
-  gap: 2rem;
-  overflow-x: scroll;
-  scroll-snap-type: x mandatory;
-  overflow-y: hidden;
-  background-color: darkred;
-  border-radius: 5px;
+    min-height: 25vh;
+    display: flex;
+    gap: 2rem;
+    overflow-x: scroll;
+    scroll-snap-type: x mandatory;
+    overflow-y: hidden;
+    background-color: darkred;
+    border-radius: 5px;
 }
-#photoCarouselPreview > li > img{
-        max-width: 15rem;
+
+#photoCarouselPreview>li>img {
+    max-width: 15rem;
     max-height: 15rem;
     border-radius: 5px;
 }
 
 
 li {
-  scroll-snap-align: center;
-  align-self: center;
+    scroll-snap-align: center;
+    align-self: center;
 }
 
 .imageslide:hover {
@@ -48,7 +46,7 @@ main {
 }
 
 p {
-	font-size: 20px;
+    font-size: 20px;
     margin: 0.5rem;
 }
 

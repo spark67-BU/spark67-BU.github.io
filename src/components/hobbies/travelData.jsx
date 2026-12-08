@@ -14,14 +14,14 @@ export default [
         location: "Boston, Massachusetts",
         description: " Anime Boston is a medium sized anime convention in downtown Boston. Thankfully, it was more accessible and had better access to public transit!"
     },
-        {
+    {
         eventName: "Anime NYC 2024",
         location: "New York City, New York",
-        description:  "Anime NYC was my favorite anime convention to travel for. While slightly smaller than AX, it still had great production value and exhibits! Of course, there was always a lot of things to do outside of the convention."
+        description: "Anime NYC was my favorite anime convention to travel for. While slightly smaller than AX, it still had great production value and exhibits! Of course, there was always a lot of things to do outside of the convention."
     },
-        {
+    {
         eventName: "Twitch Con",
         location: "San Diego, California",
         description: "  While not an anime convention, it was still a great event to visit, with great artists and chances to meet people I watch regularly in the livestreaming space!"
-        }
-    ]
+    }
+]

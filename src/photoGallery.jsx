@@ -8,7 +8,7 @@ import { createRoot } from 'react-dom/client'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <Header></Header>
-  <PhotoGallery></PhotoGallery>
+    <PhotoGallery></PhotoGallery>
     <Footer></Footer>
   </StrictMode>,
 )
