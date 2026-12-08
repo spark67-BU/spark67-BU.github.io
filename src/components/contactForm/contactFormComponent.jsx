@@ -1,7 +1,6 @@
 import {useState} from 'react'
 import { createElement } from 'react';
-import uniCatSpin from '../../assets/unicatspin.gif'
-import umiCatSpin from '../../assets/umicatspin.gif'
+
 //Since React Forms was not covered in our live lecture, I referred to the Module 6 code and walkthrough for this.
 export default function ContactFormComponent() {
 
@@ -117,7 +116,6 @@ const regexParagraph = /^[a-zA-Z0-9]{2,}$/;
                 setHidden(true);
                }
      }
-     //https://stackoverflow.com/questions/65989536/how-to-define-a-img-tag-inside-a-react-createelement-in-react
 
 
 

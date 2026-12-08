@@ -99,7 +99,7 @@ article.Complete:hover {
     border-color: yellow;
 }
 article.expected:hover, article.Planned:hover {
-    border-color: grey;
+    border-color: lightgray;
 }
 
 
