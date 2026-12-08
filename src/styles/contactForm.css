@@ -93,3 +93,13 @@ justify-content: center;
 .errorMessage {
     color: red;
 }
+
+.postSubmission {
+    display:flex;
+    flex-direction: column;
+}
+
+.postSubmission > img {
+    max-width: 300px;
+    align-self: center;
+}

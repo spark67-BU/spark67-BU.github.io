@@ -1,6 +1,7 @@
 import {useState} from 'react'
 import { createElement } from 'react';
-
+import uniCatSpin from '../../assets/unicatspin.gif'
+import umiCatSpin from '../../assets/umicatspin.gif'
 //Since React Forms was not covered in our live lecture, I referred to the Module 6 code and walkthrough for this.
 export default function ContactFormComponent() {
 
@@ -182,7 +183,11 @@ const regexParagraph = /^[a-zA-Z0-9]{2,}$/;
     </form>
   </div>
   
-  <h2 id="submitMessage" className="finalMessage" hidden = {!hidden}>{`Thank you ${formData["nameData"]} for reaching out to me. I will be looking out for an email from ${formData["emailData"]} with the content ${formData["paragraphData"]}. Please wait for a reply from SeanPark.Contact@pm.me`}</h2> 
+  <div className="postSubmission" >
+  <h2 id="submitMessage" className="finalMessage"hidden = {!hidden} >{`Thank you ${formData["nameData"]} for reaching out to me. I will be looking out for an email from ${formData["emailData"]} with the content ${formData["paragraphData"]}. Please wait for a reply from SeanPark.Contact@pm.me`}</h2> 
+  <img src={uniCatSpin}hidden = {!hidden} />
+  <img src={umiCatSpin} hidden = {!hidden}/>
+</div>
 </main>
 
     )
