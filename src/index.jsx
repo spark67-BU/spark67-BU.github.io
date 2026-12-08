@@ -10,8 +10,11 @@ import './styles/indexStyle.css'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <Header></Header>
+    <main>
     <Hero></Hero>
     <AboutMe></AboutMe>
+        </main>
+
     <Footer></Footer>
   </StrictMode>,
 )
