@@ -35,12 +35,8 @@ export default function PhotoGallery() {
 
   function expandPhoto(image, currentTarget) {
         const expandedImage = document.getElementById("imageFocus");
-      // let sourceString  = image.src;
       expandedImage.src = image;
-    //   expandedImage.src = sourceString.replace("compressedImages", "fullImage");
-    //   let imageTag = sourceString.substring(sourceString.lastIndexOf("/"));
-    // console.log(imageTag);
-    //   console.log(expandedImage.src);
+
     expandedImage.alt = currentTarget.alt;
     const imageDescription = document.getElementById("imageDescription");
     imageDescription.innerHTML = currentTarget.alt;
@@ -51,35 +47,35 @@ return (
   <h1>Welcome to my Photo Gallery</h1>
   <h2>
     Occasionally, I take photos at places I visit! And rarely I will edit them.
-    Take a look below:
+    Click any inside the carousel to see the larger image:
   </h2>
   <div id="photoCarouselContainer">
 
     <ul id="photoCarouselPreview">
       <li className="imageslide">
         <img
-          alt="landscape photo of three wolf statues at NC State"
+          alt="landscape photo of three wolf statues at NC State during the fall"
           src={photo2} loading="lazy"
           onClick={(event) => expandPhoto(photo2Full, event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
-          alt="photo of a wolf statue during the winter at NC State"
+          alt="close up photo of a wolf statue during the winter at NC State"
           src={photo3} loading="lazy"
           onClick={(event) => expandPhoto(photo3Full, event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
-          alt="photo of a wolf statue during the winter at NC State"
+          alt="a zoomed out photo of a wolf statue during the winter at NC State"
           src={photo4} loading="lazy"
           onClick={(event) => expandPhoto(photo4Full, event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
-          alt="photo of a wolf statue during the winter at NC State"
+          alt="photo of a wolf statue looking directly towards the camera during the winter at NC State"
           src={photo5} loading="lazy"
           onClick={(event) => expandPhoto(photo5Full,  event.currentTarget)}
         />
@@ -93,7 +89,7 @@ return (
       </li>
       <li className="imageslide">
         <img
-          alt="landscape photo of three wolf statues during winter at NC State"
+          alt="landscape photo of three wolf statues during winter at NC State with students playing in the snow"
           src={photo7} loading="lazy"
           onClick={(event) => expandPhoto(photo7Full,  event.currentTarget)}
         />
@@ -107,7 +103,7 @@ return (
       </li>
       <li className="imageslide">
         <img
-          alt="image of a lime scooter on a bridge during the winter at NC State"
+          alt="image of a lime bike on a bridge during the winter at NC State"
           src={photo10} loading="lazy"
           onClick={(event) => expandPhoto(photo10Full,  event.currentTarget)}
         />
@@ -128,28 +124,28 @@ return (
       </li>
       <li className="imageslide">
         <img
-          alt="Photo of the Talley Student Union during the afternoon"
+          alt="Landscape photo of the Talley Student Union at dusk"
           src={photo14} loading="lazy"
           onClick={(event) => expandPhoto(photo14Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
-          alt="Photo of the Talley Student Union during the afternoon"
+          alt="Portrait photo of the Talley Student Union during at dusk"
           src={photo15} loading="lazy"
           onClick={(event) => expandPhoto(photo15Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
-          alt="Photo of the NC State Belltower"
+          alt="Portrait photo of the NC State Belltower"
           src={photo17} loading="lazy"
           onClick={(event) => expandPhoto(photo17Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
-          alt="Photo of the NC State Belltower"
+          alt="Portrait photo of the NC State Belltower, edited"
           src={photo18} loading="lazy"
           onClick={(event) => expandPhoto(photo18Full,  event.currentTarget)}
         />
