@@ -24,10 +24,10 @@ input {
 }
 
 textarea {
-    min-width: 20rem;
+    min-width: 15rem;
     min-height: 10rem;
     font-size: 20px;
-    width: 90%;
+    max-width: 425px;
 }
 
 
