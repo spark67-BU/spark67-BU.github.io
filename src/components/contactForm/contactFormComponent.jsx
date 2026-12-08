@@ -129,7 +129,7 @@ export default function ContactFormComponent() {
       <div id="formDiv" className="Form" hidden={hidden}>
         <form id="ContactMeForm" onSubmit={handleSubmit}>
           <div className="InputSection">
-            <label htmlFor="FirstName">Name</label>
+            <label htmlFor="name">Name</label>
             <input
               id="name"
               type="text"
@@ -143,7 +143,7 @@ export default function ContactFormComponent() {
           </div>
 
           <div className="InputSection">
-            <label htmlFor="EmailInput">Email</label>
+            <label htmlFor="email">Email</label>
             <input
               id="email"
               type="email"
@@ -163,7 +163,6 @@ export default function ContactFormComponent() {
               id="TextInput"
               placeholder="I am contacting you because..."
               value={formData.paragraphData}
-              type="paragraphInput"
               name="paragraphData"
               onChange={handleChange} />
             <p id="erorMessageParagraphInput" className="errorMessage" > {errors.paragraphData}</p>
@@ -188,8 +187,8 @@ export default function ContactFormComponent() {
 
       <div className="postSubmission" >
         <h2 id="submitMessage" className="finalMessage" hidden={!hidden} >{`Thank you ${formData["nameData"]} for reaching out to me. I will be looking out for an email from ${formData["emailData"]} with content ${formData["paragraphData"]}. Please wait for a reply from SeanPark.Contact@pm.me`}</h2>
-        <img src={uniCatSpin} hidden={!hidden} />
-        <img src={umiCatSpin} hidden={!hidden} />
+        <img src={uniCatSpin} alt="a cat named uni spinning. hidden until form submitted" hidden={!hidden} />
+        <img src={umiCatSpin} alt="a cat named uni spinning. hidden until form submitted" hidden={!hidden} />
       </div>
     </main>
 
