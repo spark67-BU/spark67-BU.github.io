@@ -1,6 +1,6 @@
-
-
-.seal , #FIDELITYSEAL, #JHUSeal {
+.seal,
+#FIDELITYSEAL,
+#JHUSeal {
     margin: 1rem;
     height: 100px;
 }
@@ -13,14 +13,14 @@ article {
 
 #education {
     display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 400px)) ;
-  justify-content: center;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 400px));
+    justify-content: center;
 }
 
 .educationArticle {
     text-align: center;
     margin: 0.5rem;
-    border: 2px solid ;
+    border: 2px solid;
     border-radius: 5px;
     background-color: white;
     display: inline-block;
@@ -33,17 +33,18 @@ article {
     margin: 0.5rem auto;
     text-align: center;
 }
-.ending > a {
-        background-color: crimson;
-        max-width: 200px;
-        max-height: 200px;
-        padding: 1rem;
-        border-radius: 5px;
+
+.ending>a {
+    background-color: crimson;
+    max-width: 200px;
+    max-height: 200px;
+    padding: 1rem;
+    border-radius: 5px;
 }
 
 h5.In-Progress {
-    color:rgb(197, 168, 1);
-    
+    color: rgb(197, 168, 1);
+
 }
 
 
@@ -52,7 +53,7 @@ h5.In-Progress {
     text-align: center;
     max-width: 400px;
     margin: 0.5rem;
-    border: 2px solid ;
+    border: 2px solid;
     border-radius: 5px;
     background-color: white;
 }
@@ -63,21 +64,21 @@ main {
 
 #WorkExperience {
     display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 400px)) ;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 400px));
 
     justify-content: center;
 
 }
 
-#futureGoals{
-        display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 400px)) ;
-  justify-content: center;
+#futureGoals {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 400px));
+    justify-content: center;
 }
 
 
 
-article > a {
+article>a {
     margin-top: 1rem;
     background-color: darkred;
     padding: 0.6rem 0.8rem;
@@ -88,32 +89,39 @@ article > a {
 
 
 article.Complete:hover {
-  border-color: lightgreen;
+    border-color: lightgreen;
 }
+
 .In-Progress:hover {
     border-color: yellow;
 }
-article.expected:hover, article.Planned:hover {
+
+article.expected:hover,
+article.Planned:hover {
     border-color: lightgray;
 }
 
 
 
-#unknown{
+#unknown {
     max-width: 100px;
 }
 
-h5.complete, h5.current, h5.Complete {
-    color:green;
+h5.complete,
+h5.current,
+h5.Complete {
+    color: green;
 }
 
 h5.Planned {
     color: gray;
 }
+
 .symbol {
     font-size: 100px;
     margin: 1rem;
 }
+
 main {
     min-height: 100vh;
 }

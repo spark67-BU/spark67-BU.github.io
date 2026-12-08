@@ -1,5 +1,5 @@
 .Hobbies {
-    overflow: hidden;
+  overflow: hidden;
 }
 
 section {
@@ -16,8 +16,8 @@ section {
   background-attachment: fixed;
 
   display: flex;
-  align-items: center;      
-  text-align: left;   
+  align-items: center;
+  text-align: left;
 }
 
 img {
@@ -27,39 +27,39 @@ img {
 
 /*This css trick came from https://css-tricks.com/fixed-background-effect/*/
 #worldofwarcraft {
-    background-image: url("../assets/ascension.webp");
-   cursor: url('https://cdn.cursors-4u.net/previews/world-of-warcraft-wow-hand-armor-0d67e864-32.webp') 32 32, auto;
+  background-image: url("../assets/ascension.webp");
+  cursor: url('https://cdn.cursors-4u.net/previews/world-of-warcraft-wow-hand-armor-0d67e864-32.webp') 32 32, auto;
 
 }
 
 #EVEOnline {
-    background-image: url("../assets/titans.webp");
-     cursor: url('../assets/Combatlog.png') 32 32, auto;
+  background-image: url("../assets/titans.webp");
+  cursor: url('../assets/Combatlog.png') 32 32, auto;
 
 }
 
 #minecraft {
-    background-image: url("../assets/minecraftBackground.webp");
+  background-image: url("../assets/minecraftBackground.webp");
   cursor: url('../assets/minecraftpickaxe.png') 32 32, auto;
 
 }
 
 #planetside2 {
-        background-image: url("../assets/arenabreakoutinfinite.webp");
+  background-image: url("../assets/arenabreakoutinfinite.webp");
   cursor: url('../assets/Regen_Injection.webp') 16 16, auto;
 
 }
 
 .gamingArticle article {
   width: min(90%, 75rem);
-	background-color:darkred;
-  color:antiquewhite;
+  background-color: darkred;
+  color: antiquewhite;
   padding: 0.5rem;
   border-radius: 5px;
 }
 
-article > p {
-    padding: 0.5rem;
+article>p {
+  padding: 0.5rem;
 }
 
 .multiLogo {
@@ -68,7 +68,7 @@ article > p {
 
 
 .wowicon:hover {
-   cursor: url('https://cdn.cursors-4u.net/previews/world-of-warcraft-wow-glowing-hand-armor-d297a8ec-32.webp') 32 32, auto;
+  cursor: url('https://cdn.cursors-4u.net/previews/world-of-warcraft-wow-glowing-hand-armor-d297a8ec-32.webp') 32 32, auto;
 
 }
 
@@ -76,7 +76,7 @@ article > p {
 
 
 
-#hobbyNav > a {
+#hobbyNav>a {
   color: black;
   font-size: 20px;
 }
@@ -84,11 +84,13 @@ article > p {
 #hobbyNav {
   text-align: center;
 }
+
 .travel-grid-container {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 400px)) ;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 400px));
   justify-content: center;
 }
+
 .travelcard {
   border: 3px solid crimson;
   border-radius: 5px;
@@ -99,11 +101,11 @@ article > p {
   background-color: white;
 }
 
-.travelcard > img {
+.travelcard>img {
   max-height: 5rem;
 }
 
-#photography > a {
+#photography>a {
   color: crimson
 }
 
@@ -111,23 +113,23 @@ article > p {
   text-align: center;
 }
 
-section > h2 {
-    max-width: 15rem;
-    	margin: 0.5rem auto;
-    text-align: center;
+section>h2 {
+  max-width: 15rem;
+  margin: 0.5rem auto;
+  text-align: center;
 }
 
-section > p {
-    max-width: 20rem;
-    	margin: 0.5rem auto;
-    text-align: center;
+section>p {
+  max-width: 20rem;
+  margin: 0.5rem auto;
+  text-align: center;
 }
 
 #photography {
-      margin: 0.5rem auto;
-      text-align: center;
+  margin: 0.5rem auto;
+  text-align: center;
 }
 
 p {
-	font-size: 20px;
+  font-size: 20px;
 }

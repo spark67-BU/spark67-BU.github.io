@@ -8,9 +8,9 @@ import { createRoot } from 'react-dom/client'
 
 createRoot(document.getElementById('root')).render(
     <StrictMode>
-    <Header></Header>
-<Hobbies></Hobbies>
-    <Footer></Footer>
+        <Header></Header>
+        <Hobbies></Hobbies>
+        <Footer></Footer>
     </StrictMode>,
 
-    )
+)
