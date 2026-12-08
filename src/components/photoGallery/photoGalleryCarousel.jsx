@@ -159,7 +159,7 @@ export default function PhotoGallery() {
           </li>
         </ul>
         <div id="fullImageContainer">
-          <img id="imageFocus" src="" alt="this is an empty image object that will populate with a selected image from the image carousel." />
+          <img id="imageFocus" src="NA" alt="The image you click will populate here. Click one!" />
           <p id="imageDescription" />
         </div>
       </div>
