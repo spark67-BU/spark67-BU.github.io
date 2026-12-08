@@ -17,8 +17,7 @@
 
 @media screen and (max-width: 600px) {
 	 .hero {
-		background-image: url("../assets/photoGalleryFolder/compressedImages/16mobile.webp");
-
+	background-image: url("../assets/photoGalleryFolder/compressedImages/16mobile.webp");
 	 }
 }
 
