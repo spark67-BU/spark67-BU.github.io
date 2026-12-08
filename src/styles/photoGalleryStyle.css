@@ -30,8 +30,7 @@ li {
 
 
 #imageFocus {
-    max-width: 80%;
-    max-height: 75vh;
+    max-height: 85vh;
     align-self: center;
     border-radius: 5px;
     margin: 1rem;
@@ -39,7 +38,7 @@ li {
 
 #fullImageContainer {
     min-height: 50vh;
-        text-align: center;
+    text-align: center;
 
 }
 

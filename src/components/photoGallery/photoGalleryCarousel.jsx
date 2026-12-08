@@ -131,7 +131,7 @@ return (
       </li>
       <li className="imageslide">
         <img
-          alt="A portrait photo of the Talley Student Union during at dusk"
+          alt="A portrait photo of the Talley Student Union  at dusk"
           src={photo15} loading="lazy"
           onClick={(event) => expandPhoto(photo15Full,  event.currentTarget)}
         />
