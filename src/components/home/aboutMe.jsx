@@ -12,7 +12,7 @@ export default function AboutMe() {
     I am a 27 year old software developer in Raleigh, North Carolina. I
     graduated from North Carolina State University in 2021 and 2023, with
     degrees in Computer Science and Philosophy. I am currently attending Boston
-    University studying Software Engineering, and I plan to pursue a Master's in
+    University studying Software Engineering, and I plan to pursue a Masters in
     Software Development.
   </p>
 </section>

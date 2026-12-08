@@ -54,105 +54,105 @@ return (
     <ul id="photoCarouselPreview">
       <li className="imageslide">
         <img
-          alt="landscape photo of three wolf statues at NC State during the fall"
+          alt="A landscape photo of three wolf statues at NC State during the fall"
           src={photo2} loading="lazy"
           onClick={(event) => expandPhoto(photo2Full, event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
-          alt="close up photo of a wolf statue during the winter at NC State"
+          alt="A close up photo of a wolf statue during the winter at NC State"
           src={photo3} loading="lazy"
           onClick={(event) => expandPhoto(photo3Full, event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
-          alt="a zoomed out photo of a wolf statue during the winter at NC State"
+          alt="A zoomed out photo of a wolf statue during the winter at NC State"
           src={photo4} loading="lazy"
           onClick={(event) => expandPhoto(photo4Full, event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
-          alt="photo of a wolf statue looking directly towards the camera during the winter at NC State"
+          alt="A photo of a wolf statue looking directly towards the camera during the winter at NC State"
           src={photo5} loading="lazy"
           onClick={(event) => expandPhoto(photo5Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
-          alt="photo of a wolf statue during the winter at NC State"
+          alt="A photo of a wolf statue during the winter at NC State"
           src={photo6} loading="lazy"
           onClick={(event) => expandPhoto(photo6Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
-          alt="landscape photo of three wolf statues during winter at NC State with students playing in the snow"
+          alt="A landscape photo of three wolf statues during winter at NC State with students playing in the snow"
           src={photo7} loading="lazy"
           onClick={(event) => expandPhoto(photo7Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
-          alt="landscape photo of three wolf statues during winter at NC State"
+          alt="A landscape photo of three wolf statues during winter at NC State"
           src={photo8} loading="lazy"
           onClick={(event) => expandPhoto(photo8Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
-          alt="image of a lime bike on a bridge during the winter at NC State"
+          alt="An image of a lime bike on a bridge during the winter at NC State"
           src={photo10} loading="lazy"
           onClick={(event) => expandPhoto(photo10Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
-          alt="squirrel on a branch eating an acorn"
+          alt="A squirrel on a branch eating an acorn"
           src={photo11} loading="lazy"
           onClick={(event) => expandPhoto(photo11Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
-          alt="Pidgeon in the middle of eating a fry"
+          alt="A pidgeon in the middle of eating a fry"
           src={photo12} loading="lazy"
           onClick={(event) => expandPhoto(photo12Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
-          alt="Landscape photo of the Talley Student Union at dusk"
+          alt="A landscape photo of the Talley Student Union at dusk"
           src={photo14} loading="lazy"
           onClick={(event) => expandPhoto(photo14Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
-          alt="Portrait photo of the Talley Student Union during at dusk"
+          alt="A portrait photo of the Talley Student Union during at dusk"
           src={photo15} loading="lazy"
           onClick={(event) => expandPhoto(photo15Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
-          alt="Portrait photo of the NC State Belltower"
+          alt="A portrait photo of the NC State Belltower"
           src={photo17} loading="lazy"
           onClick={(event) => expandPhoto(photo17Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
-          alt="Portrait photo of the NC State Belltower, edited"
+          alt="A edited portrait photo of the NC State Belltower"
           src={photo18} loading="lazy"
           onClick={(event) => expandPhoto(photo18Full,  event.currentTarget)}
         />
       </li>
       <li className="imageslide">
         <img
-          alt="squirrel in boston"
+          alt="A photo of a squirrel in boston"
           src={photo1} loading="lazy"
           onClick={(event) => expandPhoto(photo1Full,  event.currentTarget)}
         />

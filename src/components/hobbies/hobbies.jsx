@@ -48,7 +48,7 @@ export default function Hobbies() {
         </h3>
         <p>
           I inherited a love of the Blizzard title "World of Warcraft" from my
-          parents, who played the original release of the MMORPG during 2004. I
+          parents who played the original release of the MMORPG during 2004. I
           am currently enjoying the new release of WoW:Forever!
         </p>
       </article>
@@ -99,8 +99,8 @@ export default function Hobbies() {
           Minecraft
         </h3>
         <p>
-          At the start of high school, I started to play minecraft. It is a
-          timeless classic, and has infinit replay value with modpack additions!
+          At the start of high school, I started to play Minecraft. It is a
+          timeless classic, and has infinite replay value with modpack additions!
         </p>
       </article>
     </div>
@@ -108,7 +108,7 @@ export default function Hobbies() {
   <section id="travel">
     <h2>Travelling!</h2>
     <p>
-      When time allows, I like to travel, mainly to attend anime conventions.
+      When time allows I like to travel, mainly to attend anime conventions.
       Here are some of the conventions I have been to:
     </p>
     <div className="travel-grid-container">
