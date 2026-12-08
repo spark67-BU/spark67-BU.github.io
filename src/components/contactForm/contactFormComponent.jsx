@@ -30,7 +30,7 @@ const regexEmail = /^[a-zA-Z0-9]+[@][a-zA-Z0-9]+[.][a-zA-Z0-9]+$/;
 
 //regex for name 
 const regexName = /^[a-zA-Z]{2,}$/;
-const regexParagraph = /^[\s\S]{2,}$/;
+const regexParagraph = /^[\s\S]{1,}$/;
 
   const emailValidation = (email) => {
     if( !regexEmail.test(email)) {
@@ -47,7 +47,7 @@ const regexParagraph = /^[\s\S]{2,}$/;
     if( !regexName.test(name)) {
             setValidity(prev => ({ ...prev, ["nameValid"]: false }))
 
-      return "Please enter a name. Requires 2 or more characters"
+      return "Please enter a name. Requires 2 or more characters, alphabetic ONLY."
 
     }
           setValidity(prev => ({ ...prev, ["nameValid"]: true }))
@@ -63,7 +63,7 @@ const regexParagraph = /^[\s\S]{2,}$/;
     if( !regexParagraph.test(paragraph)) {
                   setValidity(prev => ({ ...prev, ["paragraphValid"]: false }))
 
-      return ""
+      return "It seems you have inputted a unacceptable character, which should be impossible. How did you do it?"
     }
               setValidity(prev => ({ ...prev, ["paragraphValid"]: true }))
 
