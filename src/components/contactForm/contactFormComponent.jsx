@@ -30,7 +30,7 @@ const regexEmail = /^[a-zA-Z0-9]+[@][a-zA-Z0-9]+[.][a-zA-Z0-9]+$/;
 
 //regex for name 
 const regexName = /^[a-zA-Z]{2,}$/;
-const regexParagraph = /^[a-zA-Z0-9]{2,}$/;
+const regexParagraph = /^[\s\S]{2,}$/;
 
   const emailValidation = (email) => {
     if( !regexEmail.test(email)) {
@@ -57,10 +57,13 @@ const regexParagraph = /^[a-zA-Z0-9]{2,}$/;
   }
   const paragraphValidation = (paragraph) => {
 
+    if(paragraph.length <= 0) {
+      return "please put down a reason as to why you are contacting me."
+    }
     if( !regexParagraph.test(paragraph)) {
                   setValidity(prev => ({ ...prev, ["paragraphValid"]: false }))
 
-      return "please put down a reason as to why you are contacting me."
+      return ""
     }
               setValidity(prev => ({ ...prev, ["paragraphValid"]: true }))
 
@@ -184,7 +187,7 @@ const regexParagraph = /^[a-zA-Z0-9]{2,}$/;
   </div>
   
   <div className="postSubmission" >
-  <h2 id="submitMessage" className="finalMessage"hidden = {!hidden} >{`Thank you ${formData["nameData"]} for reaching out to me. I will be looking out for an email from ${formData["emailData"]} with the content ${formData["paragraphData"]}. Please wait for a reply from SeanPark.Contact@pm.me`}</h2> 
+  <h2 id="submitMessage" className="finalMessage"hidden = {!hidden} >{`Thank you ${formData["nameData"]} for reaching out to me. I will be looking out for an email from ${formData["emailData"]} with content ${formData["paragraphData"]}. Please wait for a reply from SeanPark.Contact@pm.me`}</h2> 
   <img src={uniCatSpin}hidden = {!hidden} />
   <img src={umiCatSpin} hidden = {!hidden}/>
 </div>
