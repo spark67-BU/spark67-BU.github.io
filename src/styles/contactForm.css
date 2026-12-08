@@ -69,3 +69,27 @@ main {
         margin: 0.5rem auto;
 justify-content: center;
 }
+
+/* .captchaobject {
+    max-width: 100px;
+}
+
+.captchaObjContainer {
+        width: 400px;
+    height: 400px;
+    border: 3px solid red;
+    padding: 1rem;
+}
+
+#drop-zone-1 {
+        width: 400px;
+    height: 400px;
+    border: 3px solid red;
+        padding: 1rem;
+
+} */
+
+
+.errorMessage {
+    color: red;
+}
