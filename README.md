@@ -17,6 +17,14 @@ https://www.freecodecamp.org/news/mailto-link-how-to-make-an-html-email-link-exa
 
 Form Validation Techniques from https://onlinecampus.bu.edu/ultra/courses/_280002_1/document/_18645458_1?linkContentId=_18645458_1
 
+### Optimization Resources:
+
+https://developer.chrome.com/docs/performance/insights/cache?utm_source=lighthouse&utm_medium=lr
+
+https://www.geeksforgeeks.org/html/how-to-optimize-images-for-faster-loading-in-html/
+
+https://pagespeed.web.dev/analysis/https-spark67-bu-github-io/ay644ethuft9wyizau4psk?form_factor=mobile
+
 Copilot (Fusion, Free tier) was used to ask questions about certain behaviors of my code (e.g. why does my nav bar thicken when modifying viewport width), general outline on how to convert my project to a React + Vite project, and how to do minor things (e.g. centering some elements). The only time Copilot was used to directly modify any files was to rename image filenames (e.g. 1-18.jpg) and to update the gallery imports to avoid trivial, repetitive tasks. The most significant use was to understand how to set up the necessary files to set up and deploy my project to github pages (which required more than the default github pages step-by-step documentation) with the necessary yaml files and etc. to set up Github Actions.
 
 
