@@ -159,7 +159,7 @@ export default function PhotoGallery() {
           </li>
         </ul>
         <div id="fullImageContainer">
-          <img id="imageFocus" />
+          <img id="imageFocus" src="NA" alt="The image you click will populate here. Click one!" />
           <p id="imageDescription" />
         </div>
       </div>
