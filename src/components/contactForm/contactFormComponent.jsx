@@ -58,6 +58,8 @@ export default function ContactFormComponent() {
   const paragraphValidation = (paragraph) => {
 
     if (paragraph.length <= 0) {
+            setValidity(prev => ({ ...prev, ["paragraphValid"]: false }))
+
       return "please put down a reason as to why you are contacting me."
     }
     if (!regexParagraph.test(paragraph)) {
