@@ -7,7 +7,7 @@ Photo Gallery: based on https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/
 
 MyHobbies: based on https://css-tricks.com/fixed-background-effect/
 
-contactForm: based on my HW1 Submission
+contactForm: based on my HW1 Submission, also based on React Forms Walkthrough in Module 6.https://onlinecampus.bu.edu/ultra/courses/_280002_1/document/_18645458_1?linkContentId=_18645458_1
 
 Migrating my HTML/JS/CSS code to React + vite: https://dev.to/werliton/migrating-a-static-htmlcssjs-project-to-react-using-vite-a-step-by-step-guide-a7m and https://transform.tools/html-to-jsx
 
@@ -15,7 +15,7 @@ https://www.toptal.com/designers/htmlarrows/symbols/
 
 https://www.freecodecamp.org/news/mailto-link-how-to-make-an-html-email-link-example-code/
 
-Form Validation Techniques from https://onlinecampus.bu.edu/ultra/courses/_280002_1/document/_18645458_1?linkContentId=_18645458_1
+Deployment of Vite/React page: https://github.com/skywarth/vite-github-pages-deployer
 
 ### Optimization Resources:
 
@@ -24,6 +24,8 @@ https://developer.chrome.com/docs/performance/insights/cache?utm_source=lighthou
 https://www.geeksforgeeks.org/html/how-to-optimize-images-for-faster-loading-in-html/
 
 https://pagespeed.web.dev/analysis/https-spark67-bu-github-io/ay644ethuft9wyizau4psk?form_factor=mobile
+
+### AI Disclosure
 
 Copilot (Fusion, Free tier) was used to ask questions about certain behaviors of my code (e.g. why does my nav bar thicken when modifying viewport width), general outline on how to convert my project to a React + Vite project, and how to do minor things (e.g. centering some elements). The only time Copilot was used to directly modify any files was to rename image filenames (e.g. 1-18.jpg) and to update the gallery imports to avoid trivial, repetitive tasks. The most significant use was to understand how to set up the necessary files to set up and deploy my project to github pages (which required more than the default github pages step-by-step documentation) with the necessary yaml files and etc. to set up Github Actions.
 
