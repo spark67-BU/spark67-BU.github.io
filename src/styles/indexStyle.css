@@ -10,7 +10,6 @@
 	justify-content: center;
 	align-items: center;
 	padding: 2rem;
-	background-image: url("../assets/photoGalleryFolder/compressedImages/16.webp");
 	background-repeat: no-repeat;
 	background-position:center;
 	background-size: auto 190vh  ;
@@ -18,10 +17,18 @@
 
 @media screen and (max-width: 600px) {
 	 .hero {
-			background-image: url("../assets/photoGalleryFolder/compressedImages/16_mobile.webp");
+		background-image: url("../assets/photoGalleryFolder/compressedImages/16_mobile.webp");
 
 	 }
 }
+
+@media screen and (min-width: 601px) {
+	 .hero {
+	background-image: url("../assets/photoGalleryFolder/compressedImages/16.webp");
+
+	 }
+}
+
 h1 {
 	border-radius: 5px;
 
