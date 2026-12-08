@@ -4,6 +4,16 @@
 
 The goal of this project is to provide a first impression of me and my general personality, as well as my professional credentials.
 
+##How to run:
+
+visit https://spark67-bu.github.io
+
+###Running from VS Code:
+
+Pre-requisites: have node.js installed.
+
+Navigate to the top level spark67-BU.github.io folder, run npm i, then run npm run dev. Navigate to the localhost address shown after running npm run dev.
+
 ## Code Layout
 
 vite.config.js: configures page directories
@@ -64,6 +74,8 @@ https://www.toptal.com/designers/htmlarrows/symbols/
 https://www.freecodecamp.org/news/mailto-link-how-to-make-an-html-email-link-example-code/
 
 Deployment of Vite/React page: https://github.com/skywarth/vite-github-pages-deployer
+
+Grid Layout references from my HW3 submission.
 
 ### Optimization Resources:
 
